@@ -27,6 +27,10 @@ Borrador v0 del catálogo de necesidades: agua y saneamiento y alimentación bá
 - [`docs/competencias.md`](docs/competencias.md): quién tiene la competencia (municipio, comunidad autónoma, Estado) y si un piloto local es viable.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md): ramas, reglas y flujo para contribuir.
 
+## Ideas en reserva
+
+- [`docs/financiacion.md`](docs/financiacion.md): ideas sobre cómo financiar la provisión en especie (sin analizar ni verificar; se retoman después de cerrar el agua).
+
 ## Enlaces
 
 - Página del proyecto en la web personal: `/proyectos/polis/`.
