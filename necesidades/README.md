@@ -136,3 +136,18 @@ Cantidad: no se mide en kg, sino en **cobertura universal y tiempos de acceso** 
 - [ ] Elegir ciudad piloto y su población por tramos de edad.
 - [ ] Multiplicar cantidades por población para obtener volúmenes (aún sin precios).
 - [ ] Después, costes y financiación.
+
+## Mapa de necesidades de supervivencia (nivel A)
+
+Cada necesidad se trabaja de forma independiente en su carpeta y en su rama. Ver [`CONTRIBUTING.md`](../CONTRIBUTING.md).
+
+| Necesidad | Rama | Estado |
+|---|---|---|
+| [Agua y saneamiento](agua/README.md) | `necesidades-basicas/agua` | Sin empezar |
+| [Alimentación básica](alimentacion/README.md) | `necesidades-basicas/alimentacion` | Sin empezar |
+| [Vivienda y alojamiento](vivienda/README.md) | `necesidades-basicas/vivienda` | Sin empezar |
+| [Energía](energia/README.md) | `necesidades-basicas/energia` | Sin empezar |
+| [Salud](salud/README.md) | `necesidades-basicas/salud` | Sin empezar |
+| [Higiene y vestido](higiene-vestido/README.md) | `necesidades-basicas/higiene-vestido` | Sin empezar |
+
+Plantilla común: [`_plantilla.md`](_plantilla.md).
