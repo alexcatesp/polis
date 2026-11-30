@@ -57,6 +57,11 @@ Un sistema basado solo en el padrón **empeora la exclusión**: las viviendas ma
 
 Esto no exige limpiar todo el padrón: lo usa como punto de partida y lo contrasta con un dato objetivo (el contador).
 
+## 5 bis. Precedente español: bloques ligados al número de residentes
+
+- Con tarifa por bloques crecientes, tener en cuenta el número de personas del hogar es un criterio de equidad: si no, los hogares grandes pagarían precios más altos [C64].
+- Málaga liga los bloques de consumo al número de residentes de la vivienda [C65]. **El documento no detalla cómo se acredita ese número**, que es justo el problema de esta ficha (padrón frente a ocupación real): hay que localizar la ordenanza fiscal de Málaga y ver qué documento se pide.
+
 ## 6. Riesgos y límites
 
 - **Protección de datos:** cruzar consumo de agua con padrón es tratamiento de datos personales (RGPD y LOPDGDD). Hace falta base legal, finalidad clara, minimización y una evaluación de impacto. Debe revisarlo un jurista.

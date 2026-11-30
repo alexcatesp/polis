@@ -87,3 +87,15 @@ Un bloque gratuito universal no es la única opción. Todas son compatibles con 
 1. Los 1.770 M€ son un coste **fiscal** real, pero no un coste de recursos nuevo: es el 39 % de lo que los hogares ya pagan.
 2. Mi expectativa, a comprobar, es que **los costes sanitarios evitados no lo justifiquen por sí solos** en un bloque universal. La justificación será más bien de derechos, de equidad y de simplicidad, o de coste reducido mediante focalización o subsidio cruzado.
 3. El agua es probablemente la necesidad **más barata** del conjunto: antes de juzgar si 1.770 M€ es mucho o poco hay que ver cuánto costarán las demás (alimentación, vivienda, energía), lo que haremos en sus ramas.
+
+## 8. Contrapunto: precedentes y posición del sector (con citas)
+
+Lo que dicen las fuentes leídas, que matiza el planteamiento de un bloque gratuito universal. Las citas literales están en [`citas.md`](citas.md).
+
+- **El sector del agua urbano español se opone a un mínimo gratuito universal.** El informe de AEAS, AGA y ECODES (2016) recomienda que no haya un mínimo de consumo gratuito [C62] y razona que un «mínimo esencial» gratuito no supone por sí mismo una mejora generalizada y que, de usarse, debería dirigirse a hogares con necesidad financiera extrema y justificada [C63]. Lo firman asociaciones de operadores: tienen su propio interés.
+- **La práctica actual es focalizada.** La práctica totalidad de los operadores tiene mecanismos de acción social [C61], que son bonificaciones en la tarifa y/o fondos de solidaridad, con los beneficiarios fijados por las administraciones públicas [C68]. La ley andaluza prevé bonificar el suministro mínimo vital a quien acredite pobreza o riesgo de exclusión [C67], sin fijar cifra [C54] [C55].
+- **Hay un precedente judicial de agua gratuita básica.** En Johannesburgo la política era de 25 L gratuitos por persona y día [C39]; el Tribunal Superior ordenó 50 L [C40], el de Apelación 42 L [C41] y el Constitucional consideró razonable la política de 25 L [C42]. Es Sudáfrica, no España: sirve de ilustración, no de norma.
+- **La ley ya fija una dotación mínima, pero para el sistema.** El RD 3/2023 pone como objetivo mínimo una dotación neta o de consumo medio de al menos 100 L por habitante y día en la zona de abastecimiento [C52]. No habla de gratuidad.
+- **Las tarifas no cubren los costes**, según DAQUAS [C59], y la factura es el 0,84 % del presupuesto familiar [C56]. Esto va unido a las cifras de [`financiacion-tarifa-por-bloques.md`](financiacion-tarifa-por-bloques.md): cualquier subida o bloque gratuito se suma a un sistema que, según su asociación, ya está infrafinanciado.
+
+**Interpretación propia (no es cita):** la alternativa a «bloque gratuito universal» que aparece en las fuentes es **focalizar la gratuidad o la bonificación en quien lo necesita**, que es lo que ya se hace. Eso baja el coste fiscal (§5.1), pero reintroduce el problema de acreditar quién es beneficiario.

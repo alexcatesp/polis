@@ -21,8 +21,14 @@ Cada cifra va con su cita literal verificada en [`citas.md`](citas.md) (identifi
 | 20 | «Often sufficient» para beber, cocinar, higiene de alimentos y manos y cara, **pero no otras prácticas de higiene** (OMS 2020) | [C01] |
 | **50** | Sphere: en un contexto **urbano de renta media**, «may be the minimum acceptable amount to maintain health and dignity». Gleick 1996 propone también 50 | [C16] [C25] |
 | 100 o más | Acceso óptimo: baño y colada en casa y limpieza del hogar quedan cubiertos (OMS 2020) | [C05] [C06] |
+| 20–25 | ONU (Ficha 35): mínimo que sigue planteando problemas sanitarios | [C35] [C43] |
+| 50–100 | ONU: «most basic needs are met and few health concerns arise» (la Ficha 35 lo atribuye a la OMS); los Estados deben tratar de suministrar al menos 50–100 L | [C35] [C43] |
+| 25 / 42 / 50 | Caso Mazibuko (Sudáfrica): 25 L gratuitos por persona y día; Tribunal Superior, 50 L; Apelación, 42 L; Constitucional: 25 L «razonable» | [C39] [C40] [C41] [C42] |
+| 100 (dotación) | RD 3/2023, art. 9: dotación neta o de consumo medio **mínima objetivo** de la zona de abastecimiento (no es un derecho individual gratuito) | [C52] |
+| 2,0–2,5 (agua total) | EFSA: adultos, con agua de bebidas y alimentos; la AESAN reproduce estos valores | [C44] [C45] [C48] [C49] |
 | 128 | Consumo medio de los hogares en España, 2024 (INE) | [C30] |
 | 2,02 €/m³ | Coste unitario del agua en España, 2024: suministro 1,09 + saneamiento 0,93 (INE) | [C32] [C34] |
+| 121 L y 2,23 €/m³ (sin IVA) | DAQUAS 2025 (cobertura del 75 % de la población): **distintos** de los del INE; no se mezclan | [C57] [C56] [C58] |
 
 **Hallazgo:** no existe una cifra científica cerrada del mínimo. La OMS reconoce que no hay evidencia empírica suficiente para definirlo para cocinar e higiene [C01]; De Buck (2015) califica la evidencia de «very low» [C20] y UKHSA no encontró evidencia concluyente [C22]. El techo gratuito es, por tanto, una **decisión normativa** que hay que justificar, no un dato. Interpretación propia (no es cita): los 20 L/día no cubren ducha ni lavadora, y Sphere apunta a 50 L/día para un contexto urbano de renta media. Ver [`fuentes.md`](fuentes.md) §3.
 

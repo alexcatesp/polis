@@ -17,6 +17,16 @@
 | `UKHSA2025` | Brini S, Carter N, Hill J, Kerr K, Qureshi M, De Brun C, Carville S. *Minimum water requirements: a rapid evidence summary*. UK Health Security Agency; 2025 (elaborado en julio de 2023, publicado en diciembre de 2025). | `ukhsa-2023-minimum-water-requirements-rapid-evidence.pdf` | `e0f214fe59b50b62…` | Open Government Licence v3.0 (según el PDF) |
 | `GLEICK1996` | Gleick PH. Basic water requirements for human activities: meeting basic needs. *Water International* 1996;21(2):83–92. | `gleick-1996-basic-water-requirements.pdf` | `264e04e67ff4632a…` | Sin verificar |
 | `INE2024` | Instituto Nacional de Estadística. *Estadística sobre el Suministro y Saneamiento del Agua. Año 2024*. Nota de prensa, 2 de julio de 2026. | `ine-2024-essa-suministro-saneamiento-agua.pdf` | `8ad5c80e1c4647d5…` | Sin verificar |
+| `OHCHR2010` | Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, ONU-Hábitat y OMS. *The Right to Water*. Fact Sheet No. 35. Naciones Unidas; 2010. | `ohchr-2010-fact-sheet-35-right-to-water.pdf` | `00d25292e7f20fe4…` | Reproducción libre citando la fuente (según el PDF) |
+| `OHCHR2012` | Relatora Especial sobre el derecho humano al agua potable y al saneamiento (Naciones Unidas). *Preguntas frecuentes* (FAQ 02, versión en español); 2012 (fecha de los metadatos del PDF). | `ohchr-2012-faq-derecho-humano-agua-es.pdf` | `19344942b46f04d5…` | Sin verificar |
+| `EFSA2010` | EFSA Panel on Dietetic Products, Nutrition, and Allergies (NDA). Scientific Opinion on Dietary Reference Values for water. *EFSA Journal* 2010;8(3):1459. doi:10.2903/j.efsa.2010.1459. | `efsa-2010-dietary-reference-values-water.pdf` | `7dd70ec4ad999cd7…` | Sin verificar |
+| `AESAN2019` | Comité Científico de la AESAN. *Informe del Comité Científico de la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) sobre Ingestas Nutricionales de Referencia para la población española*. Ref. AESAN-2019-003, Revista del Comité Científico n.º 29. Aprobado el 22 de mayo de 2019. | `aesan-2019-ingestas-nutricionales-referencia.pdf` | `99ba67382e5fc714…` | Sin verificar |
+| `CARMICHAEL2013` | Carmichael C, Odams S, Murray V, Sellick M, Colbourne J. Water shortages and extreme events: a call for research. *Journal of Water and Health* 2013;11(3):377–381. | `carmichael-2013-water-shortages-extreme-events.pdf` | `4e0b2833144fda3e…` | Sin verificar |
+| `RD3_2023` | Real Decreto 3/2023, de 10 de enero, por el que se establecen los criterios técnico-sanitarios de la calidad del agua de consumo, su control y suministro. BOE n.º 9, de 11 de enero de 2023. BOE-A-2023-628 (texto consolidado). | `boe-2023-rd-3-2023-calidad-agua-consumo.pdf` | `494f1c7035cfea2f…` | Legislación (BOE) |
+| `LEY9_2010` | Ley 9/2010, de 30 de julio, de Aguas de Andalucía. BOJA n.º 155, de 9 de agosto de 2010; BOE n.º 208, de 27 de agosto de 2010. BOE-A-2010-13465 (texto consolidado). | `boe-2010-ley-9-2010-aguas-andalucia.pdf` | `fa48ad7c552ce843…` | Legislación (BOE) |
+| `DAQUAS2025` | Asociación Española del Agua Urbana (DAQUAS). *Datos sobre los servicios del agua urbana en España. Resultados del XVIII Estudio Nacional de Suministro de Agua Potable y Saneamiento en España 2025*. Informe de prensa. Madrid, 3 de diciembre de 2025. | `aeas-2025-xviii-estudio-nacional-informe-prensa.pdf` | `f759bea11d107556…` | Sin verificar |
+| `DAQUAS2025F` | Asociación Española del Agua Urbana (DAQUAS). *Datos del sector del agua urbana en España 2025* (folleto). XVIII Estudio Nacional de Suministro de Agua Potable y Saneamiento en España 2025. | `aeas-2025-folleto-datos-sector-agua-urbana.pdf` | `fd380b8aba51b3ee…` | Sin verificar |
+| `AEAS2016` | AEAS (Asociación Española de Abastecimientos de Agua y Saneamiento), AGA (Asociación Española de Empresas Gestoras de Servicios de Agua Urbana) y ECODES. *Social sustainability in the urban water sector: current situation and recommendations*. 2016. (Es un informe de asociaciones de operadores del sector.) | `aeas-2016-social-sustainability-urban-water-sector.pdf` | `b6915c5f9e436473…` | Sin verificar |
 
 ## Citas
 
@@ -359,4 +369,318 @@
 — Instituto Nacional de Estadística. *Estadística sobre el Suministro y Saneamiento del Agua. Año 2024*. Nota de prensa, 2 de julio de 2026. **p. PDF 2.** Fuente: `INE2024`.
 
 *Cita compuesta: los fragmentos están en la misma página del original, en ese orden o separados por otro texto de la tabla o del párrafo.*
+
+### C35
+
+**Afirmación que respalda:** La Ficha 35 de la ONU atribuye a la OMS que se necesitan entre 50 y 100 L por persona y día para cubrir la mayoría de las necesidades básicas con pocos problemas de salud, y que 20–25 L es un mínimo que sigue planteando problemas sanitarios.
+
+> According to WHO, between 50 and 100 litres of water per person per day are needed to ensure that most basic needs are met and few health concerns arise. Access to 20-25 litres per person per day represents a minimum, but this amount raises health concerns because it is insufficient to meet basic hygiene and consumption requirements.
+
+— Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, ONU-Hábitat y OMS. *The Right to Water*. Fact Sheet No. 35. Naciones Unidas; 2010. **p. PDF 13 (impresa 8).** Fuente: `OHCHR2010`.
+
+*Nota:* Es la ONU quien atribuye la cifra a la OMS; en los documentos de la OMS leídos (2003, 2020) no aparece formulada así.
+
+### C36
+
+**Afirmación que respalda:** Esas cantidades son indicativas y dependen del contexto y del grupo.
+
+> These amounts are indicative as they might depend on a particular context and might differ for some groups depending on their health status, work, climate conditions or other factors.
+
+— Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, ONU-Hábitat y OMS. *The Right to Water*. Fact Sheet No. 35. Naciones Unidas; 2010. **p. PDF 13 (impresa 8).** Fuente: `OHCHR2010`.
+
+### C37
+
+**Afirmación que respalda:** El derecho al agua no da derecho a una cantidad ilimitada.
+
+> The right to water therefore covers access to water to sustain life and health and to meet basic needs and does not entitle individuals to an unlimited amount of water.
+
+— Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, ONU-Hábitat y OMS. *The Right to Water*. Fact Sheet No. 35. Naciones Unidas; 2010. **p. PDF 13 (impresa 8).** Fuente: `OHCHR2010`.
+
+### C38
+
+**Afirmación que respalda:** En emergencias se ha sugerido una provisión mínima de 7,5 a 15 L por persona y día.
+
+> In emergencies--such as natural disasters, conflicts or post-conflict situations--a basic provision of 7.5 to 15 litres minimum per person per day has been suggested, as there may not be enough water to cover all personal and domestic uses.
+
+— Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, ONU-Hábitat y OMS. *The Right to Water*. Fact Sheet No. 35. Naciones Unidas; 2010. **p. PDF 43 (impresa 38).** Fuente: `OHCHR2010`.
+
+### C39
+
+**Afirmación que respalda:** Caso Mazibuko contra la ciudad de Johannesburgo: la política municipal incluía un suministro básico gratuito de 25 L por persona y día (6.000 L por hogar y mes).
+
+> In Mazibuko v. City of Johannesburg, the applicants challenged the legality and constitutionality of the City's policy of imposing prepayment water meters, as well as the provision of a free basic water supply of 25 litres per person per day or 6,000 litres per household per month.
+
+— Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, ONU-Hábitat y OMS. *The Right to Water*. Fact Sheet No. 35. Naciones Unidas; 2010. **p. PDF 45 (impresa 40).** Fuente: `OHCHR2010`.
+
+### C40
+
+**Afirmación que respalda:** En el caso Mazibuko, el Tribunal Superior ordenó 50 L gratuitos por persona y día.
+
+> The Court also ordered the City to provide Phiri residents with 50 litres of free water per person per day.
+
+— Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, ONU-Hábitat y OMS. *The Right to Water*. Fact Sheet No. 35. Naciones Unidas; 2010. **p. PDF 46 (impresa 41).** Fuente: `OHCHR2010`.
+
+### C41
+
+**Afirmación que respalda:** En el caso Mazibuko, el Tribunal Supremo de Apelación fijó 42 L por residente y día en lugar de los 50 L del Tribunal Superior.
+
+> It upheld the appeal and ordered that 42 litres of water per Phiri resident per day would constitute sufficient water instead of the 50 litres ordered by the High Court.
+
+— Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, ONU-Hábitat y OMS. *The Right to Water*. Fact Sheet No. 35. Naciones Unidas; 2010. **p. PDF 46 (impresa 41).** Fuente: `OHCHR2010`.
+
+### C42
+
+**Afirmación que respalda:** En el caso Mazibuko, el Tribunal Constitucional consideró razonable respecto a la Constitución la política de 25 L gratuitos por persona y día.
+
+> Contradicting the findings of both the High Court and the Supreme Court of Appeal, the Constitutional Court found that the free basic water policy adopted by the City of 25 litres per person per day was reasonable with regard to the Constitution and that the use of prepaid water meters was lawful.
+
+— Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, ONU-Hábitat y OMS. *The Right to Water*. Fact Sheet No. 35. Naciones Unidas; 2010. **p. PDF 46 (impresa 41).** Fuente: `OHCHR2010`.
+
+### C43
+
+**Afirmación que respalda:** La Relatora Especial de la ONU responde que 20 L por habitante y día es una cantidad mínima, con problemas de salud, y que los Estados deben tratar de suministrar al menos 50 a 100 L por persona y día.
+
+> No. Veinte litros diarios por habitante es una cantidad mínima necesaria para satisfacer los niveles esenciales mínimos del derecho, pero subsisten aún considerables problemas para la salud. Para asegurar la plena realización del derecho, los Estados deben tratar de suministrar al menos cincuenta a cien litros de agua por persona al día.
+
+— Relatora Especial sobre el derecho humano al agua potable y al saneamiento (Naciones Unidas). *Preguntas frecuentes* (FAQ 02, versión en español); 2012 (fecha de los metadatos del PDF). **p. PDF 2.** Fuente: `OHCHR2012`.
+
+### C44
+
+**Afirmación que respalda:** EFSA define ingestas adecuadas de agua total en adultos: 2,0 L/día las mujeres y 2,5 L/día los hombres.
+
+> Available data for adults permit the definition of AIs as 2.0 L/day (P 95 3.1 L) for females and 2.5 L/day (P95 4.0 L) for males.
+
+— EFSA Panel on Dietetic Products, Nutrition, and Allergies (NDA). Scientific Opinion on Dietary Reference Values for water. *EFSA Journal* 2010;8(3):1459. doi:10.2903/j.efsa.2010.1459. **p. PDF 1.** Fuente: `EFSA2010`.
+
+### C45
+
+**Afirmación que respalda:** Esas ingestas son de agua total (bebida, bebidas y humedad de los alimentos) y solo valen con temperatura y actividad física moderadas.
+
+> The reference values for total water intake include water from drinking water, beverages of all kind, and from food moisture and only apply to conditions of moderate environmental temperature and moderate physical activity levels (PAL 1.6).
+
+— EFSA Panel on Dietetic Products, Nutrition, and Allergies (NDA). Scientific Opinion on Dietary Reference Values for water. *EFSA Journal* 2010;8(3):1459. doi:10.2903/j.efsa.2010.1459. **p. PDF 1.** Fuente: `EFSA2010`.
+
+### C46
+
+**Afirmación que respalda:** EFSA asume que los alimentos aportan el 20–30 % del agua total y las bebidas el 70–80 %.
+
+> It is normally assumed that the contribution of food to total dietary water intake is 20 to 30%, while 70 to 80% are provided by beverages.
+
+— EFSA Panel on Dietetic Products, Nutrition, and Allergies (NDA). Scientific Opinion on Dietary Reference Values for water. *EFSA Journal* 2010;8(3):1459. doi:10.2903/j.efsa.2010.1459. **p. PDF 36.** Fuente: `EFSA2010`.
+
+### C47
+
+**Afirmación que respalda:** Mismas ingestas para mayores; embarazo (+300 mL/día) y lactancia (unos +700 mL/día).
+
+> The same AIs as for adults are defined for the elderly. For pregnant women the same water intake as in non-pregnant women plus an increase in proportion to the increase in energy intake (300 mL/day) is proposed. For lactating women adequate water intakes of about 700 mL/day above the AIs of non-lactating women of the same age are derived.
+
+— EFSA Panel on Dietetic Products, Nutrition, and Allergies (NDA). Scientific Opinion on Dietary Reference Values for water. *EFSA Journal* 2010;8(3):1459. doi:10.2903/j.efsa.2010.1459. **p. PDF 1.** Fuente: `EFSA2010`.
+
+### C48
+
+**Afirmación que respalda:** El Comité Científico de la AESAN adopta directamente las ingestas de referencia de EFSA para macronutrientes y energía.
+
+> En el caso de los macronutrientes y la energía se han adoptado directamente las ingestas nutricionales de referencia determinadas por EFSA (Tablas 1 a 5 del Anexo I)
+
+— Comité Científico de la AESAN. *Informe del Comité Científico de la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) sobre Ingestas Nutricionales de Referencia para la población española*. Ref. AESAN-2019-003, Revista del Comité Científico n.º 29. Aprobado el 22 de mayo de 2019. **p. PDF 9.** Fuente: `AESAN2019`.
+
+### C49
+
+**Afirmación que respalda:** El informe de la AESAN incluye una tabla de requerimientos de agua de EFSA (2017): para adultos de 18 años o más, 2,5 (hombres) y 2 (mujeres) L/día.
+
+> Tabla 5. Requerimientos promedios para agua (EFSA, 2017)
+>
+> ≥18 años 2,5 2
+
+— Comité Científico de la AESAN. *Informe del Comité Científico de la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) sobre Ingestas Nutricionales de Referencia para la población española*. Ref. AESAN-2019-003, Revista del Comité Científico n.º 29. Aprobado el 22 de mayo de 2019. **p. PDF 18.** Fuente: `AESAN2019`.
+
+*Cita compuesta: los fragmentos están en la misma página del original, en ese orden o separados por otro texto de la tabla o del párrafo.*
+
+*Nota:* Tabla del Anexo I. Es el valor de EFSA 2017 reproducido por la AESAN, distinto del dictamen de EFSA 2010 de otra cita; coinciden en 2,0 y 2,5 L/día para adultos.
+
+### C50
+
+**Afirmación que respalda:** Carmichael y otros citan los 15–20 L de Sphere y señalan que no estaba claro de dónde sale la base de evidencia de esas cantidades.
+
+> They suggest a quantity of between 15 and 20 litres/person/day
+>
+> However, it was unclear where the evidence base for these quantities and times was developed from.
+
+— Carmichael C, Odams S, Murray V, Sellick M, Colbourne J. Water shortages and extreme events: a call for research. *Journal of Water and Health* 2013;11(3):377–381. **p. PDF 2 (impresa 2).** Fuente: `CARMICHAEL2013`.
+
+*Cita compuesta: los fragmentos están en la misma página del original, en ese orden o separados por otro texto de la tabla o del párrafo.*
+
+### C51
+
+**Afirmación que respalda:** En el Reino Unido, las compañías de agua deben proporcionar por medios alternativos un mínimo de 10 L al día ante un fallo de suministro.
+
+> water companies within the UK are required to provide by alternative means a minimum of 10 litres per day in the event of a supply failure
+
+— Carmichael C, Odams S, Murray V, Sellick M, Colbourne J. Water shortages and extreme events: a call for research. *Journal of Water and Health* 2013;11(3):377–381. **p. PDF 2 (impresa 2).** Fuente: `CARMICHAEL2013`.
+
+### C52
+
+**Afirmación que respalda:** El Real Decreto 3/2023 fija como objetivo mínimo una dotación neta o de consumo medio de al menos 100 L por habitante y día (salvo que el plan hidrológico fije una superior).
+
+> El volumen de agua de consumo distribuida deberá ser suficiente para las necesidades higiénico-sanitarias de la población y el desarrollo de la actividad de la zona de abastecimiento. A estos efectos, la dotación neta o de consumo medio, como objetivo mínimo, debe ser, al menos, 100 litros por habitante y día, salvo que el plan hidrológico vigente haya establecido una dotación superior en cuyo caso no podrá minorarse.
+
+— Real Decreto 3/2023, de 10 de enero, por el que se establecen los criterios técnico-sanitarios de la calidad del agua de consumo, su control y suministro. BOE n.º 9, de 11 de enero de 2023. BOE-A-2023-628 (texto consolidado). **p. PDF 16.** Fuente: `RD3_2023`.
+
+*Nota:* Es un objetivo de dotación del abastecimiento de una zona, no un derecho individual a 100 L gratuitos.
+
+### C53
+
+**Afirmación que respalda:** La administración local debe mejorar el acceso al agua de consumo de toda la población, en particular de los grupos vulnerables, incluidas las personas sin conexión a la red.
+
+> La administración local adoptará las medidas necesarias para mejorar el acceso al agua de consumo para toda la población, en particular para los grupos vulnerables o en riesgo de exclusión social, incluyendo a las personas que no disfrutan de conexión a las redes de distribución municipal.
+
+— Real Decreto 3/2023, de 10 de enero, por el que se establecen los criterios técnico-sanitarios de la calidad del agua de consumo, su control y suministro. BOE n.º 9, de 11 de enero de 2023. BOE-A-2023-628 (texto consolidado). **p. PDF 17.** Fuente: `RD3_2023`.
+
+### C54
+
+**Afirmación que respalda:** La ley andaluza ampara el derecho humano al agua como acceso universal, domiciliario y a precio accesible de un volumen de agua para necesidades básicas, sin fijar la cifra.
+
+> amparan la garantía y protección del derecho humano al agua entendido como el acceso universal, de carácter domiciliario y a un precio accesible y unitario, de un volumen de agua apta para el consumo humano para atender las necesidades básicas, así como al saneamiento.
+
+— Ley 9/2010, de 30 de julio, de Aguas de Andalucía. BOJA n.º 155, de 9 de agosto de 2010; BOE n.º 208, de 27 de agosto de 2010. BOE-A-2010-13465 (texto consolidado). **p. PDF 73.** Fuente: `LEY9_2010`.
+
+### C55
+
+**Afirmación que respalda:** La ley andaluza remite a un reglamento las condiciones de prestación y acceso del derecho al agua concebido como mínimo vital.
+
+> Las condiciones de prestación y acceso al derecho humano al agua, concebido como mínimo vital, serán objeto de desarrollo reglamentario
+
+— Ley 9/2010, de 30 de julio, de Aguas de Andalucía. BOJA n.º 155, de 9 de agosto de 2010; BOE n.º 208, de 27 de agosto de 2010. BOE-A-2010-13465 (texto consolidado). **p. PDF 73.** Fuente: `LEY9_2010`.
+
+### C56
+
+**Afirmación que respalda:** Precio medio del agua de uso doméstico en 2025: 2,23 €/m³ sin IVA (1,29 abastecimiento y 0,94 saneamiento); la factura es el 0,84 % del presupuesto familiar.
+
+> En el año 2025, el precio medio del agua para uso doméstico se sitúa (sin IVA) en 2,23
+>
+> (el 58%) corresponden al servicio de abastecimiento y 0,94
+>
+> La factura del agua supone el 0,84% del presupuesto familiar
+
+— Asociación Española del Agua Urbana (DAQUAS). *Datos sobre los servicios del agua urbana en España. Resultados del XVIII Estudio Nacional de Suministro de Agua Potable y Saneamiento en España 2025*. Informe de prensa. Madrid, 3 de diciembre de 2025. **p. PDF 4.** Fuente: `DAQUAS2025`.
+
+*Cita compuesta: los fragmentos están en la misma página del original, en ese orden o separados por otro texto de la tabla o del párrafo.*
+
+*Nota:* Distinto del 2,02 €/m³ del INE (otro año, otra definición y cobertura): no se mezclan.
+
+### C57
+
+**Afirmación que respalda:** Consumo medio de los hogares según el Estudio Nacional de DAQUAS 2025: 121 L por habitante y día.
+
+> El consumo medio del agua en los hogares ha disminuido hasta los 121 litros/habitante/día.
+
+— Asociación Española del Agua Urbana (DAQUAS). *Datos sobre los servicios del agua urbana en España. Resultados del XVIII Estudio Nacional de Suministro de Agua Potable y Saneamiento en España 2025*. Informe de prensa. Madrid, 3 de diciembre de 2025. **p. PDF 1.** Fuente: `DAQUAS2025`.
+
+*Nota:* Distinto del 128 L del INE (otro año, otra definición y cobertura): no se mezclan.
+
+### C58
+
+**Afirmación que respalda:** Cobertura del Estudio Nacional de DAQUAS 2025: el 75 % de la población.
+
+> La cobertura alcanza el 75% de la población
+
+— Asociación Española del Agua Urbana (DAQUAS). *Datos del sector del agua urbana en España 2025* (folleto). XVIII Estudio Nacional de Suministro de Agua Potable y Saneamiento en España 2025. **p. PDF 2.** Fuente: `DAQUAS2025F`.
+
+### C59
+
+**Afirmación que respalda:** DAQUAS afirma que las tarifas siguen sin cubrir los costes.
+
+> Las tarifas siguen sin cubrir los costes y se debe avanzar con más decisión en ese sentido para garantizar la sostenibilidad medioambiental, económica y social de los servicios de agua.
+
+— Asociación Española del Agua Urbana (DAQUAS). *Datos sobre los servicios del agua urbana en España. Resultados del XVIII Estudio Nacional de Suministro de Agua Potable y Saneamiento en España 2025*. Informe de prensa. Madrid, 3 de diciembre de 2025. **p. PDF 1.** Fuente: `DAQUAS2025`.
+
+### C60
+
+**Afirmación que respalda:** Quién gestiona el abastecimiento: 35 % entidades públicas, 33 % empresas privadas, 22 % mixtas y 10 % servicios municipales.
+
+> El 35% de la población es abastecida por entidades públicas, el 33% por empresas privadas, el 22% por empresas mixtas y el 10% restante por servicios municipales.
+
+— Asociación Española del Agua Urbana (DAQUAS). *Datos sobre los servicios del agua urbana en España. Resultados del XVIII Estudio Nacional de Suministro de Agua Potable y Saneamiento en España 2025*. Informe de prensa. Madrid, 3 de diciembre de 2025. **p. PDF 1.** Fuente: `DAQUAS2025`.
+
+### C61
+
+**Afirmación que respalda:** La práctica totalidad de los operadores de agua cuenta con mecanismos de acción social para asegurar la asequibilidad.
+
+> La práctica totalidad de los operadores de los servicios de agua cuenta con mecanismos de acción social, para asegurar la asequibilidad y cumplir el Derecho Humano al Agua.
+
+— Asociación Española del Agua Urbana (DAQUAS). *Datos sobre los servicios del agua urbana en España. Resultados del XVIII Estudio Nacional de Suministro de Agua Potable y Saneamiento en España 2025*. Informe de prensa. Madrid, 3 de diciembre de 2025. **p. PDF 1.** Fuente: `DAQUAS2025`.
+
+### C62
+
+**Afirmación que respalda:** El informe del sector (AEAS, AGA y ECODES) recomienda que no haya un mínimo de consumo gratuito y que el agua sea asequible, no gratuita.
+
+> Guarantee the Human Right to water: water should be affordable, nor free of charge
+>
+> There should not be a minimum volume of consumption free of charge.
+
+— AEAS (Asociación Española de Abastecimientos de Agua y Saneamiento), AGA (Asociación Española de Empresas Gestoras de Servicios de Agua Urbana) y ECODES. *Social sustainability in the urban water sector: current situation and recommendations*. 2016. (Es un informe de asociaciones de operadores del sector.) **p. PDF 17.** Fuente: `AEAS2016`.
+
+*Cita compuesta: los fragmentos están en la misma página del original, en ese orden o separados por otro texto de la tabla o del párrafo.*
+
+*Nota:* Es la posición de las asociaciones de operadores del sector, no un hallazgo científico; su argumento figura en la cita siguiente.
+
+### C63
+
+**Afirmación que respalda:** Su razonamiento: aplicar un «mínimo esencial» totalmente gratuito no supone por sí mismo una mejora generalizada y, de usarse, debería dirigirse a hogares con necesidad financiera extrema y justificada.
+
+> does not entail, in itself, a widespread improvement
+>
+> If this criterion is used, it should be aimed to those households with extreme and justified financial need.
+
+— AEAS (Asociación Española de Abastecimientos de Agua y Saneamiento), AGA (Asociación Española de Empresas Gestoras de Servicios de Agua Urbana) y ECODES. *Social sustainability in the urban water sector: current situation and recommendations*. 2016. (Es un informe de asociaciones de operadores del sector.) **p. PDF 13.** Fuente: `AEAS2016`.
+
+*Cita compuesta: los fragmentos están en la misma página del original, en ese orden o separados por otro texto de la tabla o del párrafo.*
+
+### C64
+
+**Afirmación que respalda:** Con tarifa por bloques crecientes, tener en cuenta el número de personas del hogar es un criterio de equidad (no una ayuda social); si no, los hogares grandes pagarían precios más altos.
+
+> When water tariffs are structured in consumption blocks with increasing prices, taking into account the number of people that live in the same household is done according to a fairness criterion.
+>
+> Otherwise, higher water rates would be charged to large households.
+
+— AEAS (Asociación Española de Abastecimientos de Agua y Saneamiento), AGA (Asociación Española de Empresas Gestoras de Servicios de Agua Urbana) y ECODES. *Social sustainability in the urban water sector: current situation and recommendations*. 2016. (Es un informe de asociaciones de operadores del sector.) **p. PDF 10.** Fuente: `AEAS2016`.
+
+*Cita compuesta: los fragmentos están en la misma página del original, en ese orden o separados por otro texto de la tabla o del párrafo.*
+
+### C65
+
+**Afirmación que respalda:** Caso de Málaga: la nueva tarifa liga los bloques de consumo al número de residentes de la vivienda.
+
+> As well, the new water rate in Málaga links consumption blocks to the number of dwellers. This new methodology solves the fairness problem when rates are structured in consumption blocks with increasing prices, hence avoiding the need for a discount for large families.
+
+— AEAS (Asociación Española de Abastecimientos de Agua y Saneamiento), AGA (Asociación Española de Empresas Gestoras de Servicios de Agua Urbana) y ECODES. *Social sustainability in the urban water sector: current situation and recommendations*. 2016. (Es un informe de asociaciones de operadores del sector.) **p. PDF 26.** Fuente: `AEAS2016`.
+
+*Nota:* El documento no detalla cómo se acredita el número de residentes.
+
+### C66
+
+**Afirmación que respalda:** Las asociaciones citan que la ONU recomienda que la factura del agua no supere el 3 % de la renta del hogar.
+
+> The UN recommends that the amount a household spends on the water bill should not be higher than 3% of its income
+
+— AEAS (Asociación Española de Abastecimientos de Agua y Saneamiento), AGA (Asociación Española de Empresas Gestoras de Servicios de Agua Urbana) y ECODES. *Social sustainability in the urban water sector: current situation and recommendations*. 2016. (Es un informe de asociaciones de operadores del sector.) **p. PDF 10.** Fuente: `AEAS2016`.
+
+*Nota:* Es una atribución de AEAS a la ONU/PNUD (informe de desarrollo humano 2006); no se ha leído el original.
+
+### C67
+
+**Afirmación que respalda:** La ley andaluza prevé que las personas en pobreza o riesgo de exclusión que lo acrediten puedan ser bonificadas en el suministro mínimo vital de agua y el saneamiento básico.
+
+> Las personas en situación de pobreza y riesgo de exclusión social que acrediten dicha condición ante la Administración responsable de la gestión de los servicios del ciclo integral podrán ser objeto de bonificación al suministro mínimo vital de agua y al saneamiento básico en los términos que reglamentariamente se determinen.
+
+— Ley 9/2010, de 30 de julio, de Aguas de Andalucía. BOJA n.º 155, de 9 de agosto de 2010; BOE n.º 208, de 27 de agosto de 2010. BOE-A-2010-13465 (texto consolidado). **p. PDF 74.** Fuente: `LEY9_2010`.
+
+### C68
+
+**Afirmación que respalda:** Esos mecanismos son bonificaciones en la tarifa y/o fondos de solidaridad, y los beneficiarios los determinan las administraciones públicas.
+
+> cuentan con mecanismos de acción social que consisten, actualmente, en bonificaciones contempladas en la tarifa de agua y/o en Fondos de Solidaridad, correspondiendo a los poderes y administraciones públicas la determinación de los beneficiarios.
+
+— Asociación Española del Agua Urbana (DAQUAS). *Datos sobre los servicios del agua urbana en España. Resultados del XVIII Estudio Nacional de Suministro de Agua Potable y Saneamiento en España 2025*. Informe de prensa. Madrid, 3 de diciembre de 2025. **p. PDF 10.** Fuente: `DAQUAS2025`.
 
