@@ -1,0 +1,119 @@
+# Necesidades básicas: catálogo y cantidades por persona
+
+> Borrador v0 (30/11/2026). Las cifras son **órdenes de magnitud** a partir de referencias conocidas (OMS, Sphere, EFSA, guías alimentarias españolas, INE). **Hay que verificarlas con la fuente primaria antes de calcular costes.** Aquí no hay costes todavía: primero, qué y cuánto.
+
+## 1. Criterio: ¿qué es una necesidad básica?
+
+Propuesta de trabajo: algo es básico si **su carencia causa un daño grave y objetivo** (enfermedad, exclusión, imposibilidad de participar en la sociedad) y **no se puede sustituir por otra cosa**. Se apoya en la teoría de las necesidades humanas de Doyal y Gough (salud física y autonomía), en el art. 25 de la Declaración Universal de Derechos Humanos y en los estándares humanitarios Sphere.
+
+Dos niveles, para decidir más adelante hasta dónde se llega:
+
+- **Nivel A, supervivencia:** lo mínimo para no enfermar ni morir.
+- **Nivel B, dignidad y prosperidad:** lo necesario para poder estudiar, trabajar y participar. Es el nivel que busca Polis («para que a partir de ahí puedan prosperar»).
+
+Las cantidades de abajo se dan en nivel B cuando hay diferencia, con el A entre paréntesis.
+
+## 2. Necesidades propuestas
+
+### 2.1 Agua (propuesta del usuario)
+
+| Uso | Cantidad por persona y día | Referencia |
+|---|---|---|
+| Beber | 2–3 L (de bebida y comida) | EFSA: ~2,0 L mujeres, ~2,5 L hombres |
+| Cocinar, higiene personal, limpieza, inodoro | 50–100 L en total para cubrir las necesidades (A: 15–20 L) | OMS; Sphere |
+| Consumo doméstico real en España | ~130 L (orden de magnitud) | INE |
+
+Incluye **saneamiento** (alcantarillado y depuración), sin el cual el agua no sirve.
+
+### 2.2 Alimentación básica (propuesta del usuario)
+
+Objetivo energético: **~2.000–2.500 kcal/día** según edad, sexo y actividad. Cantidades orientativas **por persona y día** en una dieta mediterránea sencilla (a validar con AESAN/SENC):
+
+| Grupo | Cantidad aprox. por día | Notas |
+|---|---|---|
+| Cereales y derivados (arroz, pasta, pan) y patata | 300–400 g | Arroz en crudo: ~60–80 g por ración |
+| Legumbres | 30–45 g en seco (3–4 raciones/semana de 60–80 g) | |
+| Verduras y hortalizas | 300–400 g | |
+| Fruta | 300 g (2–3 piezas) | |
+| Lácteos | 400–500 mL o equivalente (2–3 raciones) | Leche, yogur, queso |
+| Huevos, pescado, carne | 3–4 raciones/semana de cada uno | Se puede sustituir por legumbres y lácteos |
+| Aceite de oliva | ~30 mL | |
+| Frutos secos | 20–30 g | |
+
+Orden de magnitud global: **~500 kg de alimentos por persona y año**.
+
+Cuestiones abiertas: dietas por edad (bebés, embarazo, mayores), salud (celíacos, alergias), religión y cultura, y si «básico» incluye proteína animal.
+
+### 2.3 Vivienda y suministros
+
+- **Alojamiento seguro y adecuado:** protege de la intemperie, con intimidad. Orden de magnitud: ~20–25 m² útiles por persona (a verificar con normativa y criterios de hacinamiento de Eurostat).
+- **Energía:** electricidad para luz, frigorífico, cocinar y cargar dispositivos, más calefacción y agua caliente. Orden de magnitud: ~1.000–1.500 kWh de electricidad por persona y año, más la energía térmica según clima (a verificar con datos de hogares del INE/IDAE).
+- **Condiciones de salubridad:** sin humedades graves, con ventilación y temperatura segura (pobreza energética).
+
+### 2.4 Salud
+
+- Atención primaria, urgencias, hospitalaria, salud mental, salud bucodental básica.
+- Medicamentos esenciales (lista de la OMS) y vacunación.
+- Salud sexual y reproductiva.
+
+Cantidad: no se mide en kg, sino en **cobertura universal y tiempos de acceso** (p. ej. médico de familia a menos de X km y de X días).
+
+### 2.5 Educación
+
+- Educación infantil, y obligatoria (en España, 6–16 años), más acceso a formación posterior.
+- Alfabetización digital básica.
+
+### 2.6 Higiene y vestido
+
+- Jabón y productos de higiene personal y menstrual. Sphere propone ~250 g de jabón por persona y mes como referencia humanitaria.
+- Ropa y calzado adecuados al clima y a la edad. Cantidad por determinar (nº de prendas por año, más crecimiento en la infancia).
+
+### 2.7 Cuidados
+
+- Cuidado de la infancia, de las personas dependientes y de los mayores. Es una necesidad básica que hoy cubren sobre todo las familias, sobre todo las mujeres, sin remunerar.
+
+### 2.8 Seguridad y justicia
+
+- Seguridad física (policía, bomberos, protección civil) y acceso a la justicia. Es lo que más se parece a lo que el Estado ya provee.
+
+### 2.9 Conectividad y movilidad (a debatir)
+
+- **Transporte** para llegar a trabajo, estudios y servicios (transporte público, bicicleta).
+- **Acceso a internet:** hoy es casi condición para estudiar, trabajar y relacionarse con la Administración.
+
+### 2.10 Seguridad económica y vínculos (a debatir)
+
+- **Renta residual** para lo que no cubra el resto (documentos, comunicaciones, ocio mínimo). Es la gran pregunta: ¿en especie o en dinero?
+- **Vínculos y participación social:** no se «reparten», pero su ausencia causa daño grave; se atiende con espacios públicos, cultura y servicios comunitarios.
+
+## 3. Resumen visual
+
+| # | Necesidad | Cantidad medible | Estado |
+|---|---|---|---|
+| 1 | Agua y saneamiento | 50–100 L/día | Propuesta del usuario |
+| 2 | Alimentación básica | 2.000–2.500 kcal/día (~500 kg/año) | Propuesta del usuario |
+| 3 | Vivienda | ~20–25 m² útiles | Candidata |
+| 4 | Energía | ~1.000–1.500 kWh/año + térmica | Candidata |
+| 5 | Salud | Cobertura y tiempos de acceso | Candidata |
+| 6 | Educación | 10 años obligatorios + infantil | Candidata |
+| 7 | Higiene y vestido | Por definir | Candidata |
+| 8 | Cuidados | Horas de cuidado por persona dependiente | Candidata |
+| 9 | Seguridad y justicia | Cobertura | Candidata |
+| 10 | Conectividad y movilidad | Por definir | A debatir |
+| 11 | Renta residual y vínculos | Por definir | A debatir |
+
+## 4. Preguntas abiertas
+
+1. ¿Nivel A (supervivencia) o nivel B (dignidad y prosperidad)?
+2. ¿Se provee **en especie** (el Estado entrega comida, vivienda…) o **en dinero/bonos** con los que cada persona compra? Cambia por completo el coste y la libertad individual.
+3. ¿Universal (todos los habitantes) o solo para quien lo necesita?
+4. ¿Qué cuenta como «habitante» (residentes, empadronados, visitantes, migrantes)?
+5. Ciudad piloto: ¿qué ciudad? Su clima, renta y población condicionan las cantidades.
+
+## 5. Próximos pasos
+
+- [ ] Fijar el criterio y el nivel (A/B).
+- [ ] Verificar cada cifra con su fuente primaria y anotar la fuente exacta.
+- [ ] Elegir ciudad piloto y su población por tramos de edad.
+- [ ] Multiplicar cantidades por población para obtener volúmenes (aún sin precios).
+- [ ] Después, costes y financiación.
