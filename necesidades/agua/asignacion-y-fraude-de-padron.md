@@ -18,15 +18,15 @@ Un empadronado fantasma **no recibe nada por sí mismo**: el agua gratuita es un
 
 ### Orden de magnitud de lo que está en juego
 
-Las categorías de acceso de la OMS (Howard y Bartram, 2003) dan estos volúmenes. El coste usa un precio medio de **~2 €/m³** (agua y saneamiento; a verificar con AEAS/INE), que **sobrestima** el coste marginal real.
+Las categorías de acceso de la OMS (2.ª ed., 2020; ver [`fuentes.md`](fuentes.md) F4) dan estos volúmenes. El coste usa el coste unitario medio del INE de 2024, **2,02 €/m³** (suministro y saneamiento, ya verificado en F3), que probablemente **sobrestima** el coste marginal real porque incluye cánones, depuración y otros costes.
 
 | Techo gratuito por persona | m³ por persona y año | Coste máximo por persona y año |
 |---|---|---|
 | 20 L/día (acceso básico) | 7,3 | ~15 € |
 | 50 L/día (acceso intermedio) | 18,3 | ~37 € |
-| 100 L/día (necesidades cubiertas) | 36,5 | ~73 € |
+| 100 L/día (necesidades cubiertas) | 36,5 | ~74 € |
 
-**Un empadronado fantasma cuesta, como máximo, entre 15 y 73 € al año** (y solo si se consume). Esto manda en el diseño: una verificación que cueste más que eso por persona no se justifica.
+**Un empadronado fantasma cuesta, como máximo, entre 15 y 74 € al año** (y solo si se consume). Esto manda en el diseño: una verificación que cueste más que eso por persona no se justifica.
 
 ## 3. Segundo hallazgo: en una política de supervivencia, el error grave es el contrario
 
@@ -67,9 +67,9 @@ Esto no exige limpiar todo el padrón: lo usa como punto de partida y lo contras
 
 ## 7. A verificar
 
-- [ ] Precio medio y coste marginal del agua y el saneamiento en la ciudad piloto.
+- [x] Precio medio nacional del agua: 2,02 €/m³ (INE 2024). Falta el de la ciudad piloto y el coste marginal.
 - [ ] Porcentaje de viviendas con contador individual.
-- [ ] Consumo doméstico por persona en España y por tramos de hogar.
+- [x] Consumo doméstico medio en España: 128 L/habitante/día (INE 2024). Falta por tramos de hogar.
 - [ ] Mecanismos legales de comprobación y baja de oficio del padrón.
 - [ ] Precedentes de «mínimo vital» de agua en municipios españoles y su diseño anti-fraude.
 - [ ] Encaje con RGPD/LOPDGDD del cruce consumo-padrón.

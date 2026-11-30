@@ -11,15 +11,21 @@
 ## 2. Cantidad por persona
 Punto de partida (de la [visión general](../README.md), a verificar): 15–20 L/día por persona para beber, cocinar e higiene básica (Sphere 15 L; OMS 20 L), más saneamiento (alcantarillado y depuración).
 
+Registro completo y estado de verificación en [`fuentes.md`](fuentes.md).
+
 | Dato | Valor | Fuente | Verificada |
 |---|---|---|---|
-| Acceso básico | ~20 L/día | OMS (Howard y Bartram, 2003) | No |
-| Acceso intermedio | ~50 L/día | OMS (Howard y Bartram, 2003) | No |
-| Necesidades cubiertas | ≥ 100 L/día | OMS (Howard y Bartram, 2003) | No |
-| Consumo doméstico medio en España | ~130 L/día por habitante | INE | No |
-| Precio medio agua y saneamiento | ~2 €/m³ | AEAS / INE | No |
+| Mínimo de supervivencia, según Gleick (1996) | 50 L/día = 5 beber + 20 saneamiento + 15 baño + 10 cocina | F1 Gleick 1996 | Sí |
+| Beber (supervivencia, clima moderado) | 2–5 L/día | F1 Gleick 1996 | Sí |
+| Acceso inadecuado / básico / intermedio / óptimo | 5 / 20 / 50 / 100+ L/día | F4 OMS (infografía, 2.ª ed.) | Sí (infografía) |
+| Consumo humanitario habitual | 15–20 L/día, con evidencia de baja calidad | F2 UKHSA | Sí |
+| Consumo medio de los hogares en España | 128 L/día por habitante (2024) | F3 INE | Sí |
+| Coste unitario del agua en España | 2,02 €/m³ (suministro 1,09 + saneamiento 0,93; 2024) | F3 INE | Sí |
+| Sphere 15 L/día; EFSA 2,0/2,5 L de agua total; ONU 50–100 L/día | — | S1, S2, S3 | No (secundarias) |
 
-**Decisión pendiente:** qué techo gratuito se adopta (20, 50 o 100 L/día), que determina el coste. A 2 €/m³ son ~15, ~37 o ~73 € por persona y año como máximo.
+**Hallazgo:** no existe una cifra científica cerrada del mínimo. El propio resumen de UKHSA concluye que 15–20 L/día «no está basado en evidencia de buena calidad». El techo gratuito es, por tanto, una **decisión normativa** que hay que justificar, no un dato.
+
+**Decisión pendiente:** qué techo gratuito se adopta (20, 50 o 100 L/día). Con el coste unitario del INE (2,02 €/m³), el coste máximo es de ~15, ~37 o ~74 € por persona y año.
 
 ## 3. Demanda agregada
 _Por ciudad y por país, según población y tramos de edad._
