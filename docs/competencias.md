@@ -1,6 +1,6 @@
 # ¿Quién tiene la competencia? ¿Piloto local o nacional?
 
-> Borrador v0 (30/11/2026). Resumen **orientativo** hecho de memoria sobre la Constitución (CE), la Ley 7/1985 de Bases del Régimen Local (LRBRL) y la LOREG. **No es asesoramiento jurídico: hay que verificarlo con el texto vigente y con un jurista antes de apoyar una decisión política en él.**
+> Borrador v0 (30/11/2026). **Auditoría del 30/11/2026: ⚠ ninguna norma, artículo ni dato de este documento se ha contrastado con el texto oficial (BOE).** Todo está escrito de memoria sobre la Constitución (CE), la Ley 7/1985 de Bases del Régimen Local (LRBRL), la LOREG y otras normas. **No usar para decidir ni citar.** No es asesoramiento jurídico: hay que verificarlo con el texto vigente y con un jurista antes de apoyar una decisión política en él.
 
 ## 1. Respuesta corta
 
@@ -45,3 +45,18 @@ Los tributos propios de los ayuntamientos (IBI, IAE, IVTM, ICIO, plusvalía muni
 - [ ] Ejemplos de mínimo vital de agua en municipios españoles.
 - [ ] Requisitos de una agrupación de electores según población.
 - [ ] Fechas del calendario electoral municipal 2027.
+
+## 8. Normas citadas: todas pendientes de contrastar con el BOE
+
+| Norma | Qué se afirma de memoria |
+|---|---|
+| CE art. 148.1.3 | Vivienda: competencia de las comunidades autónomas |
+| CE art. 149.1.16 | Bases y coordinación general de la sanidad: Estado |
+| CE art. 149.1.22 | Aguas que discurren por más de una comunidad: Estado |
+| CE art. 149.1.25 | Bases del régimen energético: Estado |
+| LRBRL arts. 25.2.a, 25.2.c, 25.2.e | Competencias municipales: urbanismo y vivienda protegida; agua y saneamiento; servicios sociales |
+| LRBRL art. 26.1 | Servicios obligatorios de los municipios y umbrales de población |
+| LRBRL art. 7.4 y Ley 27/2013 (LRSAL) | Límites a las competencias «impropias» de los ayuntamientos |
+| LOREG | Candidaturas por partidos, coaliciones y agrupaciones de electores |
+| Fecha de las municipales de 2027 | «Mayo de 2027» |
+| Tributos municipales | IBI, IAE, IVTM, ICIO, plusvalía, tasas y precios públicos |
