@@ -1,70 +1,81 @@
 # Registro de fuentes: agua
 
 > Consulta del 30/11/2026. Rama `necesidades-basicas/agua`.
->
-> **Criterio:** una cifra solo se marca *Verificada* si se ha leído en la fuente primaria. Si solo se conoce a través de otro texto (un resumen, una noticia, un buscador), se marca *Secundaria* y no se usa para decidir.
->
-> **Método de lectura:** los PDFs se guardan en `docs/Agua/` (carpeta **no versionada**: licencias como CC BY-NC-SA no son compatibles con CC0, y pesan mucho). No se leen enteros: se convierten a texto y se buscan los pasajes relevantes. Las páginas citadas son las del PDF, salvo indicación.
 
-## 1. Lo que dicen las fuentes sobre cuánta agua hace falta
+## Cómo se garantiza que no hay invenciones
 
-### 1.1 Hallazgo principal: casi todo es convención y opinión experta
+1. **Cada dato de una fuente va con su cita literal.** El texto exacto, la página y la referencia completa están en [`citas.md`](citas.md) (generado desde [`citas.json`](citas.json)). Aquí solo se resumen las citas y se enlazan con su identificador, por ejemplo **[C16]**.
+2. **Comprobación automática.** [`modelos/verificar_citas.py`](modelos/verificar_citas.py) abre cada PDF original y comprueba que cada cita aparece tal cual en la página indicada, y que el archivo es el mismo (huella SHA-256). Si se cambia una cifra o se inventa una frase, el script falla. Se probó con seis alteraciones y detectó todas.
+3. **Lo que no es cita se rotula.** Las deducciones y los cálculos propios van en la sección 3, y lo que solo se conoce por buscadores o de memoria, en la sección 4, marcado **«no usar»**.
+4. **Los PDFs no se suben al repositorio**, solo sus citas: la OMS publica con licencia no comercial (CC BY-NC-SA) y el repositorio es CC0, y algunos pesan mucho (Sphere, 6 MB, quedaría en el historial de git para siempre). Cada persona los descarga en `docs/Agua/` con el nombre que figura en `citas.md`.
 
-- **OMS 2020** (PDF p. 11): «Insufficient empirical evidence is available to define a minimum quantity of water necessary for cooking, personal hygiene, food hygiene and other forms of domestic hygiene. Experience and expert opinion suggest that 20 L/person/day is often sufficient for drinking, cooking, food hygiene, handwashing and face washing, but not other hygiene practices.»
-- **OMS 2020** (§7.5): no hay evidencia suficiente para derivar un mínimo para cocinar; la de lavado de manos y cara es «consistent expert opinion»; la de beber es de calidad «moderate».
-- **De Buck y otros 2015** (revisión sistemática, 3.630 artículos, 6 estudios retenidos): «these studies do not contain enough data with relevance to a specific amount of water, and the level of evidence is very low».
-- **UKHSA 2023**: ninguna revisión encontró evidencia que responda de forma concluyente cuál es el mínimo; los 15–20 L/día «not based on good quality evidence».
+## 1. Lo que dicen las fuentes (resumen, cada punto con su cita)
 
-Por tanto el techo gratuito de Polis es una **decisión normativa**: se apoya en estas referencias, pero no se puede presentar como un dato científico.
+### 1.1 No hay una cifra científica cerrada del mínimo
 
-### 1.2 Referencias por tramo de volumen (todas leídas en el original)
+- La OMS reconoce que no hay evidencia empírica suficiente para fijar un mínimo para cocinar e higiene, y que 20 L/día «suelen bastar» para beber, cocinar, higiene de alimentos y lavado de manos y cara, pero no otras prácticas de higiene **[C01]**. No hay evidencia suficiente para un mínimo de cocina **[C09]**, y para lavarse manos y cara solo hay opinión experta coincidente **[C10]**.
+- La OMS califica de «moderate» la evidencia de los mínimos para beber **[C08]**.
+- La revisión sistemática de De Buck: sus estudios no tienen datos suficientes sobre una cantidad concreta de agua y el nivel de evidencia es «very low» **[C20]**, con 6 estudios retenidos de 3.630 artículos **[C19]**; piden más investigación **[C21]**.
+- UKHSA: no se identificó evidencia que responda de forma concluyente **[C22]**; el mensaje de 15–20 L/día no se basa en evidencia de buena calidad **[C23]**, y una de las revisiones no pudo establecer la base de evidencia de la recomendación de Sphere **[C24]**.
 
-| L/persona/día | Qué es | Fuente y pasaje |
+### 1.2 Referencias por volumen
+
+| L/persona/día | Qué dice la fuente | Citas |
 |---|---|---|
-| **2,7 – 5,3** | Mínimo para **beber** (hidratación directa y con los alimentos): 2,7 mujer y 3,2 hombre sedentarios en clima templado; 4,6 con actividad moderada a 28–32 °C; 5,3 lactancia con esa actividad. Evidencia «moderate». Se basa en valores de referencia IOM, EFSA y NHMRC | OMS 2020, Tabla 7 (PDF p. 27) |
-| **7,5** | «Mínimo absoluto» de corta duración; insuficiente para la higiene personal básica | OMS 2003 (resumen, PDF p. 3), Sphere 2018 (sequía aguda) y OMS 2020 (§7.3, PDF p. 57) |
-| **15** | Mínimo humanitario de Sphere: «established practice. It is never a "maximum"». Desglose: beber 2,5–3; higiene 2–6; cocinar 3–6 (total 7,5–15) | Sphere 2018, estándar de agua 2.1 (PDF p. 132; p. impresa 107) |
-| **20** | «Often sufficient for drinking, cooking, food hygiene, handwashing and face washing, **but not other hygiene practices**» (es decir, sin ducha ni lavadora) | OMS 2020 (PDF p. 11) |
-| **50** | Sphere: «In an urban middle-income context, 50 litres per person per day **may be the minimum acceptable amount to maintain health and dignity**». OMS 2020: con grifo en la parcela el consumo típico sube a ~50 | Sphere 2018 (PDF p. 132); OMS 2020 (§7.3, PDF p. 57) |
-| **50** | Propuesta de un «basic water requirement» de 50 (5 beber + 20 saneamiento + 15 baño + 10 cocina) | Gleick 1996 |
-| **100 o más** | Acceso óptimo: «bathing and laundry at the home» y la limpieza del hogar quedan cubiertos (volumen típico) | OMS 2020, Tabla 11 (PDF p. 52) |
+| 2,7 – 5,3 (beber) | 3,2 hombres y 2,7 mujeres en clima templado; 4,6 con trabajo moderado a temperatura alta; 5,3 para lactantes con actividad física | **[C02] [C03] [C04]** |
+| 2 – 4,5 (beber) | Rango de Gleick para beber | **[C28]** |
+| 7,5 | Mínimo de la OMS 2003; «mínimo absoluto» de corta duración según la OMS 2020 y Sphere | **[C11] [C12] [C07] [C16]** |
+| 15 | Mínimo de Sphere: «práctica establecida», «nunca un máximo» | **[C15] [C16]** |
+| 7,5 – 15 | Desglose de Sphere: ingesta 2,5–3, higiene 2–6, cocina 3–6 | **[C17]** |
+| 20 | «Often sufficient» para beber, cocinar, higiene de alimentos y manos y cara, **pero no otras prácticas de higiene** | **[C01]** |
+| 50 | Sphere: en contexto urbano de renta media, 50 L «may be the minimum acceptable amount to maintain health and dignity» | **[C16]** |
+| 50 | Gleick recomienda un requerimiento básico de 50 L = 20 saneamiento + 15 baño + 10 cocina + beber | **[C25] [C26] [C27] [C28]** |
+| 100 o más | Acceso óptimo: baño y colada en casa y limpieza del hogar quedan cubiertos | **[C05] [C06]** |
+| 128 | Consumo medio de los hogares en España, 2024 | **[C30] [C31]** |
+| 2,02 €/m³ | Coste unitario del agua en España, 2024 (suministro 1,09 + saneamiento 0,93) | **[C32] [C33] [C34]** |
 
-**Aviso sobre la OMS:** los números 5,3 / 20 / 50 / 100+ de su Tabla 11 son **volúmenes típicos que se observan** según el tipo de acceso (distancia, tiempo, grifo en casa), no cantidades que recomiende la OMS. Mi resumen anterior de estos niveles como «cantidades de acceso básico, intermedio y óptimo» no distinguía esto. Las dos ediciones (2003 y 2020) los traen igual; un resultado de buscador que atribuía los niveles solo a la edición de 2020 era incorrecto.
+Los niveles 5,3 / 20 / 50 / 100 de la OMS (Tabla 11) se presentan como «typical volumes of water used in the home» según el nivel de acceso **[C05]**; en la edición de 2003 ya aparecían **[C13]**. Sphere añade un objetivo de asequibilidad: 5 % o menos de la renta del hogar **[C18]**. Gleick propone tarifas «lifeline» **[C29]**.
 
-### 1.3 Qué implica para el techo gratuito (a debatir)
+## 2. Qué se ha leído de cada documento
 
-- **20 L/día** cubre beber, cocinar y lavarse manos y cara, pero **no** ducha ni lavadora ni limpieza del hogar. Es un mínimo de supervivencia, no de vida cotidiana en una vivienda española.
-- **50 L/día** es la referencia que Sphere da explícitamente para un **contexto urbano de renta media**, «para mantener salud y dignidad», y encaja con Gleick. Es el candidato natural si Polis apunta a que la gente pueda prosperar.
-- **100 L/día** es el volumen típico del acceso óptimo, cercano al consumo medio español (128 L).
-- Sphere propone además un indicador de asequibilidad: gastar en agua **no más del 5 % de la renta** del hogar (PDF p. 132).
+| Fuente (clave en `citas.md`) | Lectura |
+|---|---|
+| `OMS2020`, 76 págs. | Pasajes concretos: resumen, Tablas 7 y 11, y el capítulo 7 (incluida la calidad de la evidencia). **No leído entero**; faltan, por ejemplo, las secciones sobre fiabilidad, continuidad y precio |
+| `OMS2003`, 39 págs. | Resumen y tabla de niveles de acceso |
+| `SPHERE2018`, 458 págs. | Solo el estándar de agua 2.1 (pp. 130–132 del PDF) |
+| `DEBUCK2015`, 14 págs. | Resumen y resultados principales |
+| `UKHSA2025`, 15 págs. | Completa |
+| `GLEICK1996`, 10 págs. | Completa |
+| `INE2024` | Nota de prensa completa |
 
-## 2. Fuentes verificadas (leídas en el original)
+## 3. Interpretaciones y cálculos propios (NO son citas)
 
-| Id | Fuente | Estado de lectura |
+Se separan para que no se confundan con lo que dicen las fuentes.
+
+| Qué | Base | Tipo |
 |---|---|---|
-| F1 | **Gleick, P. H. (1996).** *Basic water requirements for human activities: meeting basic needs.* Water International 21(2): 83–92. [PDF](https://susana.org/_resources/documents/default/2-176-gleick-1996-basic-water-needs-en.pdf) | Leída completa. 50 L = 5 beber + 20 saneamiento + 15 baño + 10 cocina. Cita que USAID, Banco Mundial y OMS usaban 20–40 L/día sin cocina ni limpieza. Propone tarifas «lifeline» |
-| F2 | **UKHSA** (Reino Unido). *Minimum water requirements: a rapid evidence summary* (búsqueda hasta 29/06/2023). [PDF](https://assets.publishing.service.gov.uk/media/6932d5145b5198836f304124/Minimum-water-requirement-rapid-evidence-summary.pdf) | Leída completa |
-| F3 | **INE.** *Estadística sobre el Suministro y Saneamiento del Agua, año 2024* (02/07/2026). [Web](https://www.ine.es/dyngs/Prensa/ESSA2024.htm) | Leída completa. 128 L/habitante/día; 2,02 €/m³ (suministro 1,09 + saneamiento 0,93) |
-| F4 | **OMS.** Infografía *Household water access, adequacy and health*. [PDF](https://www.who.int/docs/default-source/wash-documents/wash/infographic-domestic-water-quantity.pdf) | Leída |
-| F5 | **OMS 2020.** *Domestic water quantity, service level and health, second edition.* Howard G, Bartram J, Williams A y otros. Ginebra, 23/12/2020. ISBN 978-92-4-001524-1. 76 págs. [Ficha](https://www.who.int/publications/i/item/9789240015241) · Archivo local: `docs/Agua/oms-2020-domestic-water-quantity-2ed.pdf` | **Leída en los pasajes clave**: resumen, Tabla 7 (beber), Tabla 11 (niveles), §7.3 y §7.5 (calidad de la evidencia). No leída entera |
-| F6 | **Sphere (2018).** *The Sphere Handbook: Humanitarian Charter and Minimum Standards in Humanitarian Response*, 4.ª ed. 458 págs. Archivo local: `docs/Agua/sphere-2018-handbook-4ed.pdf` | **Leído** el estándar de agua 2.1 (indicadores y notas de orientación, PDF p. 132). El resto del manual no |
-| F7 | **OMS 2003.** Howard G, Bartram J. *Domestic water quantity, service level and health.* WHO/SDE/WSH/03.02. 39 págs. Archivo local: `docs/Agua/oms-2003-domestic-water-quantity-1ed.pdf` | **Leída** en el resumen y la tabla de niveles de acceso |
-| F8 | **De Buck E, Borra V, De Weerdt E, Vande Veegaete A, Vandekerckhove P (2015).** *A systematic review of the amount of water per person per day needed to prevent morbidity and mortality in (post-)disaster settings.* PLOS ONE 10(5): e0126395. doi:10.1371/journal.pone.0126395. 14 págs. Archivo local: `docs/Agua/debuck-2015-plosone-agua-por-persona-y-dia.pdf` | **Leída** en el resumen y los resultados principales |
+| «Los 20 L no cubren ducha ni lavadora» | Combina [C01] (20 L no cubre «other hygiene practices») con [C06] (el baño y la colada en casa se asocian al acceso óptimo) | Interpretación |
+| «50 L es el candidato natural» para que la gente prospere | Se apoya en [C16] y [C25], pero la elección del techo es una decisión política, no un dato | Opinión |
+| Coste máximo de 15 / 37 / 74 € por persona y año para 20 / 50 / 100 L/día | `L × 365 / 1000 × 2,02 €/m³` con [C32] | Cálculo propio |
+| Coste fiscal de ~708 / ~1.770 / ~3.539 M€ | Lo anterior × 48 millones. La cifra de 48 millones la dio el usuario y **no está verificada** | Cálculo propio |
+| Factura media de ~94 € por persona y año (~4.530 M€) | `128 L × 365 / 1000 × 2,02 €/m³` con [C30] y [C32]; supone el mismo precio medio para los hogares que para todos los usuarios | Cálculo propio con supuesto |
+| Resultados de la tarifa por bloques | Modelo en [`modelos/modelo_bloques.py`](modelos/modelo_bloques.py), con supuestos (distribución del consumo, elasticidad) | Modelo con supuestos |
 
-## 3. Fuentes secundarias (no usar para decidir hasta verificar)
+## 4. Sin verificar: no usar para decidir
 
-| Id | Dato | Cómo se ha conocido | Falta |
-|---|---|---|---|
-| S2 | **EFSA (2010)**: ingesta adecuada de agua total 2,0 L (mujeres) y 2,5 L (hombres), adultos, clima y actividad moderados; incluye agua de alimentos | Resumen de un buscador | Leer el dictamen (*EFSA Journal* 8(3):1459, doi:10.2903/j.efsa.2010.1459). Wiley devuelve 403 a lectores automáticos |
-| S3 | **ONU / OHCHR**: los Estados deben aspirar a 50–100 L/persona/día; 20 L como mínimo con preocupaciones sanitarias | Resultado de buscador sobre la página de preguntas frecuentes del OHCHR | Leer OHCHR (FAQ/Ficha 35) y la Observación General 15 del CESCR |
-| S5 | **España**: propuesta del Ministerio de Medio Ambiente (2006) de garantizar por ley 60 L/persona/día; **Medina Sidonia** (Cádiz) aplica 3 m³/persona/mes (~100 L/día) a hogares vulnerables; la ley andaluza de aguas introduce el derecho al agua como mínimo vital | Resultados de buscador (artículos y blogs) | Localizar la norma o la ordenanza original y confirmar si sigue vigente |
-| S6 | **AESAN / Ministerio de Sanidad**: recomendación de ingesta de agua | Una asociación oncológica la atribuye a AESAN (2019) citando a EFSA; los medios no coinciden | Localizar el documento original de AESAN |
+Información que solo se conoce por buscadores, resúmenes o memoria. **No hay cita literal ni se ha comprobado en el original.**
 
-## 4. Qué falta para cerrar la verificación
+| Id | Contenido | Estado |
+|---|---|---|
+| S2 | EFSA 2010: ingesta adecuada de agua total de 2,0 L (mujeres) y 2,5 L (hombres) | Pendiente de leer el dictamen (EFSA Journal 8(3):1459). Wiley devuelve 403 a lectores automáticos |
+| S3 | ONU/OHCHR: «50 a 100 L» y 20 L como mínimo | Pendiente de leer OHCHR y la Observación General 15 del CESCR |
+| S5 | España: propuesta ministerial de 2006 de 60 L/día, Medina Sidonia (3 m³ por persona y mes), ley andaluza de aguas | Pendiente de localizar la norma u ordenanza original |
+| S6 | AESAN o Ministerio de Sanidad: recomendación de ingesta de agua | Pendiente de localizar el documento |
+| S7 | Elasticidad-precio: Espey y otros 1997 (–0,51), Dalhuisen y otros 2003, Martínez-Espiñeira (Sevilla), Barberán y otros (Zaragoza), Valencia | Solo resultados de buscador. Pendiente de leer los originales |
 
-- [ ] Dictamen de la EFSA de 2010 (S2).
-- [ ] OHCHR y Observación General 15 del CESCR (S3).
-- [ ] Fuentes oficiales españolas: AESAN/Ministerio de Sanidad (S6) y normativa u ordenanzas sobre mínimo vital (S5).
+## 5. Pendiente
+
+- [ ] Leer y citar S2, S3, S5, S6 y S7.
 - [ ] Estudio nacional de AEAS-AGA (tarifas y consumos) y tablas detalladas del INE, para la distribución real del consumo.
-- [ ] Estudios de elasticidad-precio (Dalhuisen 2003, Espey 1997, Marzano 2018, estudios españoles).
-- [ ] Leer en F5 las secciones sobre fiabilidad, continuidad y precio (§5–6) y, en F6, la parte de asequibilidad.
+- [ ] Completar la lectura de `OMS2020` (fiabilidad, continuidad y precio) y del apartado de asequibilidad de `SPHERE2018`.
+- [ ] Auditar `necesidades/README.md` y `docs/competencias.md` (en `main`): contienen cifras y normas **de memoria**, sin cita.

@@ -44,7 +44,7 @@ Quien consume la media paga prácticamente lo mismo, quien consume poco paga muc
 
 | Supuesto | Estado | Efecto si es falso |
 |---|---|---|
-| Consumo medio 128 L/persona/día y precio medio 2,02 €/m³ | **Verificado** (INE 2024, F3) | — |
+| Consumo medio 128 L/persona/día y precio medio 2,02 €/m³ | **Verificado** (INE 2024 [C30] [C32]) | — |
 | Población 48 M | Redondeo; verificar con el INE | Escala lineal de los totales |
 | **Distribución del consumo** lognormal con CV 0,5 | **Supuesto**: el INE solo da la media | Poco efecto hasta 50 L (CV 0,3–0,8 da precios similares); mucho a 100 L |
 | **Elasticidad** entre –0,1 y –0,5 | Fuentes **secundarias** (§4) | Es el parámetro que más pesa a 50 L |
@@ -57,7 +57,7 @@ Quien consume la media paga prácticamente lo mismo, quien consume poco paga muc
 
 ## 4. Elasticidad: qué se sabe
 
-Fuentes **secundarias** (resultados de buscador; no he leído los originales):
+Fuentes **secundarias** (resultados de buscador; **no verificadas ni citables**, ver [`fuentes.md`](fuentes.md) §4, S7):
 
 - Espey y otros (1997), metaanálisis: elasticidad media de –0,51, con 124 estimaciones de 24 artículos.
 - Dalhuisen y otros (2003), *Land Economics* 79(2):292–308, metaanálisis: no he podido confirmar su cifra media.

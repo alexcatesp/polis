@@ -1,6 +1,6 @@
 # Justificación económica del agua gratuita
 
-> Borrador v0 (30/11/2026). Rama `necesidades-basicas/agua`. Entrada de cálculo verificada: **INE 2024** (128 L/habitante/día; 2,02 €/m³; ver [`fuentes.md`](fuentes.md) F3). Población: 48 millones (cifra redonda del usuario, a verificar con el INE). Todo lo demás está marcado.
+> Borrador v0 (30/11/2026). Rama `necesidades-basicas/agua`. Entradas de cálculo verificadas: **INE 2024** (128 L/habitante/día [C30]; 2,02 €/m³ [C32]; ver [`citas.md`](citas.md)). Población: 48 millones (cifra redonda del usuario, a verificar con el INE). Todo lo demás está marcado.
 
 ## 1. La pregunta
 

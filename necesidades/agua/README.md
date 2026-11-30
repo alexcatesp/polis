@@ -11,20 +11,20 @@
 ## 2. Cantidad por persona
 Punto de partida (de la [visión general](../README.md), a verificar): 15–20 L/día por persona para beber, cocinar e higiene básica (Sphere 15 L; OMS 20 L), más saneamiento (alcantarillado y depuración).
 
-Registro completo y estado de verificación en [`fuentes.md`](fuentes.md). Las cifras siguientes están leídas en la fuente primaria.
+Cada cifra va con su cita literal verificada en [`citas.md`](citas.md) (identificadores **[C..]**); el registro y los límites, en [`fuentes.md`](fuentes.md).
 
-| L/persona/día | Qué es | Fuente |
+| L/persona/día | Qué dice la fuente | Citas |
 |---|---|---|
-| 2,7–5,3 | Mínimo para **beber** (según sexo, clima y actividad) | OMS 2020, Tabla 7 |
-| 7,5 | Mínimo absoluto de corta duración | OMS 2003; Sphere 2018 |
-| 15 | Mínimo humanitario (beber, cocinar, higiene básica) | Sphere 2018, estándar 2.1 |
-| 20 | «A menudo suficiente» para beber, cocinar, manos y cara, pero **no** ducha ni lavadora | OMS 2020 |
-| **50** | «Mínimo aceptable para mantener salud y dignidad» en contexto **urbano de renta media** | Sphere 2018; Gleick 1996 |
-| 100 o más | Volumen típico del acceso óptimo (ducha y lavadora en casa) | OMS 2020, Tabla 11 |
-| 128 | Consumo medio real de los hogares en España | INE 2024 |
-| 2,02 €/m³ | Coste unitario del agua en España (suministro 1,09 + saneamiento 0,93) | INE 2024 |
+| 2,7–5,3 | Mínimo para **beber** según sexo, clima y actividad (OMS 2020) | [C02] [C03] [C04] |
+| 7,5 | «Mínimo absoluto» de corta duración (OMS 2003, OMS 2020, Sphere 2018) | [C11] [C07] [C16] |
+| 15 | Mínimo de Sphere: «práctica establecida», «nunca un máximo» | [C15] [C16] |
+| 20 | «Often sufficient» para beber, cocinar, higiene de alimentos y manos y cara, **pero no otras prácticas de higiene** (OMS 2020) | [C01] |
+| **50** | Sphere: en un contexto **urbano de renta media**, «may be the minimum acceptable amount to maintain health and dignity». Gleick 1996 propone también 50 | [C16] [C25] |
+| 100 o más | Acceso óptimo: baño y colada en casa y limpieza del hogar quedan cubiertos (OMS 2020) | [C05] [C06] |
+| 128 | Consumo medio de los hogares en España, 2024 (INE) | [C30] |
+| 2,02 €/m³ | Coste unitario del agua en España, 2024: suministro 1,09 + saneamiento 0,93 (INE) | [C32] [C34] |
 
-**Hallazgo:** no existe una cifra científica cerrada del mínimo. La OMS 2020 admite que no hay evidencia empírica suficiente para definir un mínimo para cocinar e higiene, y la revisión sistemática de De Buck (2015) la califica de «very low». El techo gratuito es, por tanto, una **decisión normativa** que hay que justificar, no un dato. Los 20 L/día no cubren ducha ni lavadora; Sphere apunta a 50 L/día para un contexto urbano de renta media.
+**Hallazgo:** no existe una cifra científica cerrada del mínimo. La OMS reconoce que no hay evidencia empírica suficiente para definirlo para cocinar e higiene [C01]; De Buck (2015) califica la evidencia de «very low» [C20] y UKHSA no encontró evidencia concluyente [C22]. El techo gratuito es, por tanto, una **decisión normativa** que hay que justificar, no un dato. Interpretación propia (no es cita): los 20 L/día no cubren ducha ni lavadora, y Sphere apunta a 50 L/día para un contexto urbano de renta media. Ver [`fuentes.md`](fuentes.md) §3.
 
 **Decisión pendiente:** qué techo gratuito se adopta (20, 50 o 100 L/día). Con el coste unitario del INE (2,02 €/m³), el coste máximo es de ~15, ~37 o ~74 € por persona y año.
 

@@ -1,0 +1,400 @@
+{
+  "fuentes": {
+    "OMS2020": {
+      "archivo": "docs/Agua/oms-2020-domestic-water-quantity-2ed.pdf",
+      "referencia": "Howard G, Bartram J, Williams A, Overbo A, Fuente D, Geere J-A. *Domestic water quantity, service level and health*, second edition. Ginebra: Organización Mundial de la Salud; 2020. ISBN 978-92-4-001524-1.",
+      "licencia": "CC BY-NC-SA 3.0 IGO (según el propio PDF)",
+      "sha256": "36aeab0a13c61c5fe35710e9780e7c2e0c2c9d3ccf9c94204761a77149f45c96"
+    },
+    "OMS2003": {
+      "archivo": "docs/Agua/oms-2003-domestic-water-quantity-1ed.pdf",
+      "referencia": "Howard G, Bartram J. *Domestic water quantity, service level and health*. Ginebra: Organización Mundial de la Salud; 2003. WHO/SDE/WSH/03.02.",
+      "licencia": "Sin verificar",
+      "sha256": "18816d3c974e8c2792531821c6a1d8c6df005f0d661558f65c181da54207a1a4"
+    },
+    "SPHERE2018": {
+      "archivo": "docs/Agua/sphere-2018-handbook-4ed.pdf",
+      "referencia": "Sphere Association. *The Sphere Handbook: Humanitarian Charter and Minimum Standards in Humanitarian Response*, 4.ª ed. Ginebra: Sphere Association; 2018. ISBN 978-1-908176-400.",
+      "licencia": "Todos los derechos reservados; reproducible sin coste con fines educativos (según el PDF)",
+      "sha256": "eeb7e680c296e15389ca8a1e5882a3796f23cbba31cfb21dd4661332c4c8cf63"
+    },
+    "DEBUCK2015": {
+      "archivo": "docs/Agua/debuck-2015-plosone-agua-por-persona-y-dia.pdf",
+      "referencia": "De Buck E, Borra V, De Weerdt E, Vande Veegaete A, Vandekerckhove P. A systematic review of the amount of water per person per day needed to prevent morbidity and mortality in (post-)disaster settings. *PLOS ONE* 2015;10(5):e0126395. doi:10.1371/journal.pone.0126395.",
+      "licencia": "Creative Commons Attribution (según el PDF)",
+      "sha256": "ba19eb38da8b3e41427ef2776189295184a16af73cb2f8acc463eac9fb564e53"
+    },
+    "UKHSA2025": {
+      "archivo": "docs/Agua/ukhsa-2023-minimum-water-requirements-rapid-evidence.pdf",
+      "referencia": "Brini S, Carter N, Hill J, Kerr K, Qureshi M, De Brun C, Carville S. *Minimum water requirements: a rapid evidence summary*. UK Health Security Agency; 2025 (elaborado en julio de 2023, publicado en diciembre de 2025).",
+      "licencia": "Open Government Licence v3.0 (según el PDF)",
+      "sha256": "e0f214fe59b50b6241dba8841fe83f6ec01632b201b7cc829df4ac65e1cc70ac"
+    },
+    "GLEICK1996": {
+      "archivo": "docs/Agua/gleick-1996-basic-water-requirements.pdf",
+      "referencia": "Gleick PH. Basic water requirements for human activities: meeting basic needs. *Water International* 1996;21(2):83–92.",
+      "licencia": "Sin verificar",
+      "sha256": "264e04e67ff4632a9a846e166b67bf8e23e8b4e245120a6708f9fe9f9554b5f0"
+    },
+    "INE2024": {
+      "archivo": "docs/Agua/ine-2024-essa-suministro-saneamiento-agua.pdf",
+      "referencia": "Instituto Nacional de Estadística. *Estadística sobre el Suministro y Saneamiento del Agua. Año 2024*. Nota de prensa, 2 de julio de 2026.",
+      "licencia": "Sin verificar",
+      "sha256": "8ad5c80e1c4647d547a34c61a3c1193882d2bd899c6a1f996cb236b525ece211"
+    }
+  },
+  "citas": [
+    {
+      "id": "C01",
+      "fuente": "OMS2020",
+      "afirmacion": "La OMS reconoce que no hay evidencia empírica suficiente para fijar un mínimo de agua para cocinar e higiene, y que 20 L/persona/día suele bastar para beber, cocinar, higiene de alimentos y lavado de manos y cara, pero no otras prácticas de higiene.",
+      "cita": "Insufficient empirical evidence is available to define a minimum quantity of water necessary for cooking, personal hygiene, food hygiene and other forms of domestic hygiene. Experience and expert opinion suggest that 20 L/person/day is often sufficient for drinking, cooking, food hygiene, handwashing and face washing, but not other hygiene practices.",
+      "pagina_pdf": 11,
+      "pagina_impresa": "ix",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C02",
+      "fuente": "OMS2020",
+      "afirmacion": "Ingesta recomendada para mantenerse hidratado en clima templado: 3,2 L/día los hombres y 2,7 L/día las mujeres (de todas las fuentes).",
+      "cita": "This approach results in a recommended intake of water (from all sources) to maintain hydration in temperate climates of 3.2 L/person/day for men and 2.7 L/person/day for women.",
+      "pagina_pdf": 26,
+      "pagina_impresa": "12",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C03",
+      "fuente": "OMS2020",
+      "afirmacion": "Mínimo para hidratación de adultos: 3,2 L/día en clima templado, y 4,6 L/día con trabajo moderado a temperatura moderadamente alta.",
+      "cita": "Thus, the quantity of water required for hydration (total direct ingestion, including food) should be a minimum of 3.2 L/day for adults in temperate climates (based on the higher requirement for males) (Table 7). Using the median time engaged in moderate work at moderately high temperatures noted above, this increases to 4.6 L/day.",
+      "pagina_pdf": 27,
+      "pagina_impresa": "13",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C04",
+      "fuente": "OMS2020",
+      "afirmacion": "Mínimo estimado de 5,3 L/persona/día para hidratación, calculado para el grupo más vulnerable (mujeres lactantes con actividad física a temperaturas moderadamente altas).",
+      "cita": "This results in an estimated minimum water quantity for fluid required for hydration (via both direct consumption and food) of 5.3 L/person/day, based on the needs of the most vulnerable (lactating women undertaking physical activity at moderately high temperatures).",
+      "pagina_pdf": 27,
+      "pagina_impresa": "13",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C05",
+      "fuente": "OMS2020",
+      "afirmacion": "La Tabla 11 de la OMS describe 'volúmenes típicos de agua usados en el hogar' por nivel de acceso: inadecuado (por debajo de 5,3 L), básico (no suele superar 20 L), intermedio (unos 50 L) y óptimo (más de 100 L).",
+      "cita": [
+        "Access level and typical volumes of water used in the home",
+        "(quantity collected can be below 5.3 L/person/day)",
+        "(average quantity unlikely to exceed 20 L/person/day)",
+        "(average quantity about 50 L/person/day)",
+        "(average quantity more than 100 L/person/day"
+      ],
+      "nota": "Celdas de una tabla (Tabla 11, repetida en el resumen); el resto de columnas de la tabla no se reproduce. La última celda lleva una llamada de nota (e) pegada a «day» en el original.",
+      "pagina_pdf": 12,
+      "pagina_impresa": "x",
+      "tambien_en_paginas": [
+        52
+      ]
+    },
+    {
+      "id": "C06",
+      "fuente": "OMS2020",
+      "afirmacion": "Con acceso óptimo (más de 100 L), la OMS indica que quedan cubiertos el baño, la colada en casa y la limpieza del hogar.",
+      "cita": [
+        "Hygiene - all food hygiene, handwashing and face washing needs should be met, including for bathing and laundry at the home, and household cleaning"
+      ],
+      "pagina_pdf": 12,
+      "pagina_impresa": "x",
+      "tambien_en_paginas": [
+        52
+      ]
+    },
+    {
+      "id": "C07",
+      "fuente": "OMS2020",
+      "afirmacion": "La OMS recoge el mínimo de Sphere (15 L), el de 7,5 L en sequía aguda como mínimo absoluto, y que el uso típico es de 20 L con instalaciones comunitarias y de 50 L con grifo en la vivienda.",
+      "cita": "According to Sphere standards, in humanitarian responses, a minimum volume of water for water intake, cooking and basic hygiene is 15 L/person/day (Sphere Project, 2018). In the acute phase of a drought, 7.5 L/person/day may be appropriate for a short time. However, this is an absolute minimum and is insufficient to ensure basic personal hygiene. In terms of estimating source volume requirements, provision of communal facilities will typically result in use of 20 L/person/day. If taps are provided to individual dwellings, this will increase to 50 L/person/day.",
+      "pagina_pdf": 57,
+      "pagina_impresa": "43",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C08",
+      "fuente": "OMS2020",
+      "afirmacion": "La OMS considera de calidad moderada la evidencia sobre los volúmenes mínimos para beber.",
+      "cita": "The quality of evidence underpinning recommended minimum volumes of water for drinking is moderate, because it is based on established published reference values and published literature.",
+      "pagina_pdf": 58,
+      "pagina_impresa": "44",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C09",
+      "fuente": "OMS2020",
+      "afirmacion": "La OMS dice que no hay evidencia suficiente para derivar un mínimo de agua para cocinar.",
+      "cita": "Insufficient evidence is available to derive a minimum quantity of water for cooking.",
+      "pagina_pdf": 58,
+      "pagina_impresa": "44",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C10",
+      "fuente": "OMS2020",
+      "afirmacion": "Sobre lavado de manos y cara, la OMS solo cuenta con opinión experta coincidente de que 20 L/persona/día suelen permitirlo.",
+      "cita": "There appears to be consistent expert opinion that provision of 20 L/ person/day often allows handwashing and face washing, in addition to drinking, cooking and food hygiene.",
+      "pagina_pdf": 59,
+      "pagina_impresa": "45",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C11",
+      "fuente": "OMS2003",
+      "afirmacion": "La edición de 2003 propone un mínimo de 7,5 L por persona y día, calculado a partir de las necesidades de mujeres lactantes con actividad moderada y temperaturas superiores a la media.",
+      "cita": "Based on estimates of requirements of lactating women who engage in moderate physical activity in above-average temperatures, a minimum of 7.5 litres per capita per day will meet the requirements of most people under most conditions.",
+      "pagina_pdf": 3,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C12",
+      "fuente": "OMS2003",
+      "afirmacion": "Ese mínimo de 2003 no incluye usos ajenos al doméstico normal.",
+      "cita": "This volume does not account for health and well-being-related demands outside normal domestic use such as water use in health care facilities, food production, economic activity or amenity use.",
+      "pagina_pdf": 3,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C13",
+      "fuente": "OMS2003",
+      "afirmacion": "La edición de 2003 ya describía los niveles de acceso con cantidades medias: sin acceso (menos de 5 L), básico (no suele superar 20 L), intermedio (unos 50 L) y óptimo (100 L o más).",
+      "cita": [
+        "No access (quantity collected often below 5 l/c/d)",
+        "Basic access (average quantity unlikely to exceed 20 l/c/d)",
+        "Intermediate access (average quantity about 50 l/c/d)",
+        "Optimal access (average quantity 100 l/c/d and above)"
+      ],
+      "nota": "Celdas de una tabla; el resto de columnas no se reproduce.",
+      "pagina_pdf": 3,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C14",
+      "fuente": "SPHERE2018",
+      "afirmacion": "Estándar de agua 2.1 de Sphere: las personas deben tener acceso equitativo y asequible a una cantidad suficiente de agua segura para beber y usos domésticos.",
+      "cita": "People have equitable and affordable access to a sufficient quantity of safe water to meet their drinking and domestic needs.",
+      "pagina_pdf": 130,
+      "pagina_impresa": "105",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C15",
+      "fuente": "SPHERE2018",
+      "afirmacion": "Indicador clave de Sphere: mínimo de 15 L por persona y día, a determinar según contexto y fase.",
+      "cita": [
+        "Average volume of water used for drinking and domestic hygiene per household",
+        "Minimum of 15 litres per person per day",
+        "Determine quantity based on context and phase of response"
+      ],
+      "pagina_pdf": 131,
+      "pagina_impresa": "106",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C16",
+      "fuente": "SPHERE2018",
+      "afirmacion": "Sphere: 15 L es una práctica establecida y nunca un máximo; en una sequía aguda pueden bastar 7,5 L un tiempo corto; en un contexto urbano de renta media, 50 L pueden ser el mínimo aceptable para mantener salud y dignidad.",
+      "cita": "A minimum of 15 litres per person per day is established practice. It is never a “maximum” and may not suit all contexts or phases of a response. For example, it is not appropriate where people may be displaced for many years. In the acute phase of a drought, 7.5 litres per person per day may be appropriate for a short time. In an urban middle-income context, 50 litres per person per day may be the minimum acceptable amount to maintain health and dignity.",
+      "pagina_pdf": 132,
+      "pagina_impresa": "107",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C17",
+      "fuente": "SPHERE2018",
+      "afirmacion": "Desglose de necesidades de Sphere: ingesta 2,5–3 L, prácticas de higiene 2–6 L, cocina básica 3–6 L, total básico 7,5–15 L.",
+      "cita": [
+        "Survival: water intake",
+        "(drinking and food)",
+        "2.5-3",
+        "Hygiene practices",
+        "2-6",
+        "Basic cooking",
+        "3-6",
+        "Total basic water",
+        "7.5-15"
+      ],
+      "nota": "Fragmentos de una tabla.",
+      "pagina_pdf": 132,
+      "pagina_impresa": "107",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C18",
+      "fuente": "SPHERE2018",
+      "afirmacion": "Sphere fija como objetivo gastar el 5 % o menos de la renta del hogar en agua para beber e higiene doméstica.",
+      "cita": [
+        "Percentage of household income used to buy water for drinking and domestic hygiene",
+        "Target 5 per cent or less"
+      ],
+      "pagina_pdf": 131,
+      "pagina_impresa": "106",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C19",
+      "fuente": "DEBUCK2015",
+      "afirmacion": "Búsqueda y selección de la revisión sistemática: de 3.630 artículos se retuvieron 6 estudios observacionales.",
+      "cita": [
+        "Out of 3,630 articles, 111 references relevant to our question were selected.",
+        "we finally retained 6 observational studies"
+      ],
+      "pagina_pdf": 1,
+      "pagina_impresa": "1",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C20",
+      "fuente": "DEBUCK2015",
+      "afirmacion": "Los estudios no contienen datos suficientes sobre una cantidad concreta de agua y el nivel de evidencia es muy bajo.",
+      "cita": "However, overall, these studies do not contain enough data with relevance to a specific amount of water, and the level of evidence is very low.",
+      "pagina_pdf": 2,
+      "pagina_impresa": "2",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C21",
+      "fuente": "DEBUCK2015",
+      "afirmacion": "Los autores concluyen que hace falta más investigación primaria sobre cantidades de agua en desastres.",
+      "cita": "More primary research on water amounts in a disaster setting is necessary, so that the humanitarian sector can further professionalise its water-related standards, indicators and interventions.",
+      "pagina_pdf": 2,
+      "pagina_impresa": "2",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C22",
+      "fuente": "UKHSA2025",
+      "afirmacion": "UKHSA no encontró evidencia que responda de forma concluyente a cuál es el mínimo de agua.",
+      "cita": "Overall, no evidence was identified to conclusively answer the research question.",
+      "pagina_pdf": 6,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C23",
+      "fuente": "UKHSA2025",
+      "afirmacion": "El mensaje común de las revisiones es de 15–20 L por persona y día, pero sin evidencia de buena calidad.",
+      "cita": "An overarching message from the reviews was a requirement for between 15 and 20 litres of water per person per day spread across drinking, cleaning, and cooking, however this was not based on good quality evidence.",
+      "pagina_pdf": 6,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C24",
+      "fuente": "UKHSA2025",
+      "afirmacion": "Una de las revisiones incluidas no pudo establecer la base de evidencia de la recomendación de Sphere de 15–20 L.",
+      "cita": [
+        "which recommended between 15 and 20 litres/person/day (l/p/d) of water",
+        "The review could not establish the evidence base for this recommendation."
+      ],
+      "pagina_pdf": 5,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C25",
+      "fuente": "GLEICK1996",
+      "afirmacion": "Gleick recomienda como estándar un requerimiento básico de 50 L por persona y día, garantizado con independencia de la situación económica, social o política.",
+      "cita": "Based on the analysis here, I recommend that international organizations, national and local governments, and water providers adopt a basic water requirement standard for human needs of 50 liters per person per day (l/p/d) and guarantee access to it independently of an individual's economic, social, or political status.",
+      "pagina_pdf": 1,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C26",
+      "fuente": "GLEICK1996",
+      "afirmacion": "El 50 de Gleick incluye 15 L para baño y 10 L para cocina como mínimos.",
+      "cita": "Using minimum levels of 15 l/p/d for bathing and 10 l/p/d for cooking, I recommend here that international organizations and water providers adopt an overall basic water requirement (BWR) of 50 liters per person per day",
+      "pagina_pdf": 6,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C27",
+      "fuente": "GLEICK1996",
+      "afirmacion": "Gleick recomienda 20 L por persona y día para saneamiento.",
+      "cita": "a minimum of 20 liters per person per day is recommended here to account for the maximum benefits of combining waste disposal and related hygiene",
+      "pagina_pdf": 3,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C28",
+      "fuente": "GLEICK1996",
+      "afirmacion": "Para beber, Gleick sitúa los requerimientos mínimos entre 2 y 4,5 L al día.",
+      "cita": "minimum water requirements are between 2,000 and 4,500 milliliters, or 2 to 4.5 liters per day",
+      "pagina_pdf": 2,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C29",
+      "fuente": "GLEICK1996",
+      "afirmacion": "Gleick propone tarifas 'lifeline' en los sistemas municipales para asegurar un nivel mínimo de servicio a todos los usuarios.",
+      "cita": "In areas served by municipal systems, subsistence water charges - lifeline rates - for basic levels would ensure provision of a minimum level of service to all users.",
+      "pagina_pdf": 6,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C30",
+      "fuente": "INE2024",
+      "afirmacion": "Consumo medio de agua de los hogares en 2024: 128 L por habitante y día.",
+      "cita": "El consumo medio de agua de los hogares fue de 128 litros por habitante y día en 2024, el mismo que en 2022.",
+      "pagina_pdf": 1,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C31",
+      "fuente": "INE2024",
+      "afirmacion": "Cómo calcula el INE el consumo medio de los hogares.",
+      "cita": "El consumo medio de agua de los hogares -calculado como cociente entre el volumen total de agua registrada y distribuida a los hogares y la población residente a 1 de julio de cada año-",
+      "pagina_pdf": 2,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C32",
+      "fuente": "INE2024",
+      "afirmacion": "Coste unitario del agua en 2024: 2,02 euros por metro cúbico.",
+      "cita": "El coste unitario del agua se situó en 2,02 euros por metro cúbico en 2024, con un aumento del 5,2% respecto al año 2022.",
+      "pagina_pdf": 2,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C33",
+      "fuente": "INE2024",
+      "afirmacion": "Definición del coste unitario del agua del INE (incluye suministro, alcantarillado, depuración y cánones).",
+      "cita": "Este coste se define como el cociente entre los importes abonados por el suministro de agua más los abonados en concepto de alcantarillado, depuración y cánones de saneamiento o vertido, y el volumen de agua registrada y distribuida a todos los usuarios.",
+      "pagina_pdf": 2,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "id": "C34",
+      "fuente": "INE2024",
+      "afirmacion": "Desglose del coste unitario: suministro 1,09 €/m³ y saneamiento 0,93 €/m³.",
+      "cita": [
+        "Por su parte, el coste unitario del suministro de agua alcanzó los 1,09 euros por metro cúbico",
+        "aumentó un 22,4%, hasta 0,93 euros."
+      ],
+      "pagina_pdf": 2,
+      "pagina_impresa": "",
+      "tambien_en_paginas": []
+    }
+  ]
+}
