@@ -47,6 +47,8 @@ Conclusiones provisionales:
 ## 7. Coste (orden de magnitud)
 Análisis en [`justificacion-economica.md`](justificacion-economica.md). Resumen provisional: coste fiscal máximo de ~708 / ~1.770 / ~3.539 M€ al año para 20 / 50 / 100 L/día y 48 M de personas, que equivale a trasladar al sector público una parte de lo que los hogares ya pagan (~39 % con 50 L/día). La justificación sanitaria está **por comprobar**.
 
+Financiación con tarifa por bloques (el bloque gratuito se paga con un precio más alto por encima): [`financiacion-tarifa-por-bloques.md`](financiacion-tarifa-por-bloques.md). Con 20 L/día se autofinancia con holgura; con 50 L/día solo si la demanda es muy poco sensible al precio (elasticidad ≈ –0,1); con 100 L/día no. Estimación con supuestos sin verificar.
+
 ## 8. Riesgos y objeciones
 
 ## 9. Fuentes

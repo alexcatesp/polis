@@ -69,7 +69,7 @@ Un bloque gratuito universal no es la única opción. Todas son compatibles con 
    | 30 % | ~212 M€ | ~531 M€ | ~1.062 M€ |
 
    Pero la focalización introduce los problemas de verificación (padrón, ingresos) que ya hemos visto y se aleja de la idea de provisión universal.
-2. **Financiar con la propia tarifa** (subsidio cruzado, la «tarifa lifeline» de Gleick 1996): bloque gratuito y precio más alto por encima. Para recaudar lo mismo con el consumo medio actual, el resto del consumo (28,5 m³/persona) tendría que subir de 2,02 a ~3,31 €/m³ (+64 %). El efecto sobre el consumo real hay que estimarlo, porque un precio mayor reduce la demanda.
+2. **Financiar con la propia tarifa** (subsidio cruzado, la «tarifa lifeline» de Gleick 1996): bloque gratuito y precio más alto por encima. Para recaudar lo mismo con el consumo medio actual, el resto del consumo (28,5 m³/persona) tendría que subir de 2,02 a ~3,31 €/m³ (+64 %). El efecto sobre el consumo real se estima en [`financiacion-tarifa-por-bloques.md`](financiacion-tarifa-por-bloques.md): con demanda sensible al precio, esta cifra se queda corta.
 3. **Bloque más pequeño** (20 L/día, ~708 M€) y ampliarlo cuando haya margen.
 
 ## 6. Datos que hay que conseguir (fuentes públicas)
