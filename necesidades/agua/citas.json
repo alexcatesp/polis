@@ -101,6 +101,12 @@
       "referencia": "AEAS (Asociación Española de Abastecimientos de Agua y Saneamiento), AGA (Asociación Española de Empresas Gestoras de Servicios de Agua Urbana) y ECODES. *Social sustainability in the urban water sector: current situation and recommendations*. 2016. (Es un informe de asociaciones de operadores del sector.)",
       "licencia": "Sin verificar",
       "sha256": "b6915c5f9e436473a50c045b9dc441d80dd09efca9aa66e02651144a35d4922b"
+    },
+    "SCA2009": {
+      "archivo": "docs/Agua/sca-sudafrica-2009-city-of-johannesburg-v-mazibuko-zasca20.pdf",
+      "referencia": "Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia.",
+      "licencia": "Sin verificar (sentencia publicada por el propio tribunal)",
+      "sha256": "38cc7e90b3b28b1a5b5d4cc7440a2fd914845c5a85b074c6cd008d2577fef7b7"
     }
   },
   "citas": [
@@ -789,6 +795,197 @@
       "cita": "cuentan con mecanismos de acción social que consisten, actualmente, en bonificaciones contempladas en la tarifa de agua y/o en Fondos de Solidaridad, correspondiendo a los poderes y administraciones públicas la determinación de los beneficiarios.",
       "pagina_pdf": 10,
       "pagina_impresa": "",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "La ley sudafricana de servicios de agua y sus reglamentos fijan un suministro básico mínimo de 6 kl por hogar y mes o 25 L por persona y día.",
+      "cita": "prescribes a basic minimum supply of water of 6kl per household per month or 25 litres per person per day.",
+      "id": "C69",
+      "pagina_pdf": 12,
+      "pagina_impresa": "12",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "El Libro Blanco de 1994 del Departamento de Agua define el suministro básico en 25 L por persona y día y dice que no se considera adecuado para una vida plena, sana y productiva.",
+      "cita": "Basic water supply is defined as 25 litres per person per day. This is considered to be the minimum required for direct consumption, for the preparation of food and for personal hygiene. It is not considered to be adequate for a full, healthy and productive life which is why it is considered as a minimum.",
+      "nota": "Es el tribunal quien cita el Libro Blanco de 1994 (Department of Water Affairs and Forestry, *Water Supply and Sanitation Policy*); no se ha leído el original.",
+      "id": "C70",
+      "pagina_pdf": 13,
+      "pagina_impresa": "13",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "En 2003 el Departamento planteaba considerar subir el nivel básico de 25 a 50 L por persona.",
+      "cita": "reviewed in future to consider increasing the basic level from 25 to 50 litres per person",
+      "nota": "Cita del marco estratégico de 2003 (*Water is Life, Sanitation is Dignity*) reproducida por el tribunal.",
+      "id": "C71",
+      "pagina_pdf": 13,
+      "pagina_impresa": "13",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "El tribunal analiza el artículo de Gleick (1996), que usaron los demandantes, y concluye que, en el mejor de los casos para ellos, un residente de Phiri necesita un mínimo de 48 L al día.",
+      "cita": "Gleick's evidence, at best for the respondents, is to the effect that a Phiri resident, who is not living in tropical or subtropical conditions, requires a minimum of 48 litres per day.",
+      "id": "C72",
+      "pagina_pdf": 14,
+      "pagina_impresa": "14",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "Documento base de la ciudad: los 6 kl por hogar se basan en el estándar de 25 L por día y un hogar de 8 personas.",
+      "cita": "The amount of 6kl is based on the RDP standard of 25l per day, and a household size of 8 people.",
+      "nota": "Cita del documento base de la ciudad de Johannesburgo reproducida por el tribunal.",
+      "id": "C73",
+      "pagina_pdf": 20,
+      "pagina_impresa": "20",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "Documento base de la ciudad: el tamaño medio de la unidad de consumo en las zonas más pobres de Johannesburgo es de 7 a 8 personas.",
+      "cita": "Evidence suggests that the average consumer unit size in the poorer areas of Johannesburg is 7 to 8 people",
+      "nota": "Cita del documento base de la ciudad reproducida por el tribunal.",
+      "id": "C74",
+      "pagina_pdf": 20,
+      "pagina_impresa": "20",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "Medida interina de la ciudad: subir de 6 a 10 kl el agua gratuita para hogares pobres identificados («targeted poor households»), usando el Registro de Indigentes como base.",
+      "cita": [
+        "That the free basic water allocation to targeted poor households be increased from 6kl to 10kl so as to ensure that up to 13 people on a stand would receive at least 25 litres of water per day.",
+        "That the City's existing Register of Indigents be used as a basis for targeting poor households ie that 10kl of free water be provided to accountholders on the Register of Indigents."
+      ],
+      "id": "C75",
+      "pagina_pdf": 20,
+      "pagina_impresa": "20",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "En enero de 2007 había 118.549 titulares de cuenta inscritos en el Registro de Indigentes.",
+      "cita": "January 2007 there were 118 549 accountholders registered on the register.",
+      "id": "C76",
+      "pagina_pdf": 21,
+      "pagina_impresa": "21",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "La ciudad admite que el método para focalizar no es perfecto, pero sostiene que es práctico y que una solución más focalizada costaría una cantidad prohibitiva.",
+      "cita": "The City concedes that the method adopted to target those that cannot afford to pay for water is not perfect but contends that it is a practical approach and that the cost of a more targeted solution would be prohibitive.",
+      "id": "C77",
+      "pagina_pdf": 21,
+      "pagina_impresa": "21",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "La ciudad alegó que no tenía recursos para dar agua gratuita suficiente a quienes no pueden pagarla.",
+      "cita": "It submitted that it did not have the resources to provide sufficient free water to those who cannot afford to pay for water.",
+      "id": "C78",
+      "pagina_pdf": 22,
+      "pagina_impresa": "22",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "Resumen de la sentencia: la autoridad local está obligada a suministrar agua gratuita a los residentes que no pueden pagarla si es razonable esperarlo.",
+      "cita": "local authority obliged to supply free water to residents who cannot afford to pay for the water if reasonable to expect it to do so",
+      "nota": "Es el resumen de la sentencia de apelación; el Tribunal Constitucional contradijo después sus conclusiones (ver la cita sobre el fallo del Constitucional en la Ficha 35).",
+      "id": "C79",
+      "pagina_pdf": 1,
+      "pagina_impresa": "1",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "El tribunal de apelación dice que no hay razón para dar agua gratuita a quienes pueden pagarla.",
+      "cita": "There is however no reason why, in the interim, free water should be provided to inhabitants of Phiri who can afford to pay for the water.",
+      "id": "C80",
+      "pagina_pdf": 26,
+      "pagina_impresa": "26",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "Los hogares inscritos en el registro de indigentes con 8 personas o menos recibían, con la medida interina de 10 kl, 42 L gratuitos por persona y día.",
+      "cita": "households registered on the register of indigents and consisting of 8 or less people are being provided with 42 litres free water per person per day.",
+      "id": "C81",
+      "pagina_pdf": 27,
+      "pagina_impresa": "27",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "El tribunal considera que le correspondería a la ciudad, no a un tribunal, rehacer la política de agua gratuita.",
+      "cita": "it would be irresponsible of a court to usurp the function of the City and to itself revise the City's free water policy",
+      "id": "C82",
+      "pagina_pdf": 24,
+      "pagina_impresa": "24",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "Contexto: en Soweto el pago de las facturas municipales era inferior al 10 %.",
+      "cita": "The payment rate of municipal bills was less than 10%.",
+      "id": "C83",
+      "pagina_pdf": 27,
+      "pagina_impresa": "27",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "SCA2009",
+      "afirmacion": "Contexto: con el sistema de consumo presunto y la red deteriorada, el consumo real en Soweto, incluidas fugas y desperdicio, era del orden de 67 kl por hogar y mes.",
+      "cita": "including wastage and leaks of water in Soweto, was in the order of 67kl per household per month.",
+      "id": "C84",
+      "pagina_pdf": 27,
+      "pagina_impresa": "27",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "OHCHR2010",
+      "afirmacion": "En Phiri, la asignación anterior era de 200 L por día para cada hogar, que tenía una media de 16 personas.",
+      "cita": "This was an increase from the previous allocation whereby each household (on average containing 16 persons) was provided with 200 litres per day.",
+      "id": "C85",
+      "pagina_pdf": 46,
+      "pagina_impresa": "41",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "OHCHR2010",
+      "afirmacion": "Con los contadores de prepago, al agotar la asignación gratuita el suministro se cortaba automáticamente y los demandantes se quedaban sin agua los últimos 15 días de cada mes.",
+      "cita": "Once this allocation was reached, the meters automatically shut off the supply. For the applicants, this meant that they went without water for the last 15 days of each month.",
+      "id": "C86",
+      "pagina_pdf": 45,
+      "pagina_impresa": "40",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "OHCHR2010",
+      "afirmacion": "El Tribunal Superior declaró ilegal, irrazonable e inconstitucional el sistema de contadores de prepago con corte automático.",
+      "cita": "the High Court ruled that the City of Johannesburg's forced prepayment water meters scheme in Phiri with automatic shut-off mechanisms was unlawful, unreasonable and unconstitutional",
+      "id": "C87",
+      "pagina_pdf": 45,
+      "pagina_impresa": "40",
+      "tambien_en_paginas": []
+    },
+    {
+      "fuente": "OHCHR2010",
+      "afirmacion": "El Tribunal Superior consideró insuficientes 25 L por persona y señaló que la ciudad tenía agua y recursos para dar 50 L, incluidos fondos del Gobierno nacional para el agua que no había usado en beneficio de los pobres.",
+      "cita": [
+        "The Court noted that 25 litres per person was insufficient, especially for people living with HIV/AIDS.",
+        "The Court noted that the City had the water and the financial resources to provide 50 litres per person per day, including through funds provided by the national Government for water provision that the City had chosen thus far not to use for the benefit of the poor."
+      ],
+      "id": "C88",
+      "pagina_pdf": 46,
+      "pagina_impresa": "41",
       "tambien_en_paginas": []
     }
   ]

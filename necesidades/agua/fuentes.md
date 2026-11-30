@@ -75,6 +75,7 @@ Los niveles 5,3 / 20 / 50 / 100 de la OMS (Tabla 11) se presentan como «typical
 | `LEY9_2010` (83 págs.) | Solo la disposición adicional decimosexta |
 | `DAQUAS2025` (11 págs.) y `DAQUAS2025F` (2 págs.) | Precio, consumo, gestión y mecanismos de acción social. No leído entero |
 | `AEAS2016` (32 págs.) | Recomendaciones, puntos 4–10 y el caso de Málaga. No leído entero |
+| `SCA2009` (37 págs.) | Sentencia del Tribunal Supremo de Apelación de Sudáfrica (caso Mazibuko): resumen, §§ 18–21, 31–37, 41–43, 46–47. No leída entera. **La sentencia del Tribunal Constitucional no se ha leído** |
 
 Descargados pero **sin leer**: `aeas-2019-financiacion-infraestructuras-ciclo-urbano-agua.pdf` (65 págs.), `aeas-2020-necesidades-inversion-renovacion-ciclo-urbano-agua.pdf` (133 págs.) y `resp-2022-inr-minerales-vitaminas.pdf` (carta sobre minerales y vitaminas, ajena al agua).
 
@@ -104,6 +105,7 @@ Información que solo se conoce por buscadores, resúmenes o memoria. **No hay c
 | S7 | Elasticidad-precio: Espey y otros 1997 (–0,51), Dalhuisen y otros 2003, Martínez-Espiñeira (Sevilla), Barberán y otros (Zaragoza), Valencia | Solo resultados de buscador. Pendiente de leer los originales |
 | S8 | «La ONU recomienda no superar el 3 % de la renta en la factura del agua» | Solo conocido a través de AEAS [C66]; falta el informe del PNUD 2006 |
 | S9 | Observación General 15 del CESCR y resolución 64/292 de la Asamblea General | No descargadas. La Ficha 35 y el FAQ ya están leídos |
+| S10 | Sentencias del Tribunal Constitucional ([2009] ZACC 28) y del Tribunal Superior de Gauteng del caso Mazibuko; estrategia nacional de agua básica gratuita (DWAF); cómo se financia en Sudáfrica | Descarga bloqueada (SAFLII y DWS devuelven 403). Solo se conoce el Constitucional por la Ficha 35 [C42]. Ver [`precedente-johannesburgo.md`](precedente-johannesburgo.md) §6 |
 
 Verificados y retirados de esta lista: la EFSA (S2), la ONU/OHCHR (S3) y la AESAN (S6). La AESAN **no da una cifra propia de agua**: reproduce la tabla de EFSA 2017 **[C48] [C49]**.
 

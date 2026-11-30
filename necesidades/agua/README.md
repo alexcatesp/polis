@@ -51,6 +51,8 @@ Conclusiones provisionales:
 - El error que más importa en una política de supervivencia es la **exclusión** (hogares con más gente de la empadronada), no la inclusión indebida.
 - Propuesta: opción D (híbrida), con control por consumo proporcionado y vía de ampliación.
 
+Precedente de Johannesburgo (caso Mazibuko): ver [`precedente-johannesburgo.md`](precedente-johannesburgo.md). Allí el agua básica es una cantidad pequeña, asignada por hogar con un tamaño supuesto y focalizada mediante un registro de indigentes, con una cifra que los tribunales discutieron (25, 42 y 50 L).
+
 ## 7. Coste (orden de magnitud)
 Análisis en [`justificacion-economica.md`](justificacion-economica.md). Resumen provisional: coste fiscal máximo de ~708 / ~1.770 / ~3.539 M€ al año para 20 / 50 / 100 L/día y 48 M de personas, que equivale a trasladar al sector público una parte de lo que los hogares ya pagan (~39 % con 50 L/día). La justificación sanitaria está **por comprobar**.
 

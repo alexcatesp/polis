@@ -27,6 +27,7 @@
 | `DAQUAS2025` | Asociación Española del Agua Urbana (DAQUAS). *Datos sobre los servicios del agua urbana en España. Resultados del XVIII Estudio Nacional de Suministro de Agua Potable y Saneamiento en España 2025*. Informe de prensa. Madrid, 3 de diciembre de 2025. | `aeas-2025-xviii-estudio-nacional-informe-prensa.pdf` | `f759bea11d107556…` | Sin verificar |
 | `DAQUAS2025F` | Asociación Española del Agua Urbana (DAQUAS). *Datos del sector del agua urbana en España 2025* (folleto). XVIII Estudio Nacional de Suministro de Agua Potable y Saneamiento en España 2025. | `aeas-2025-folleto-datos-sector-agua-urbana.pdf` | `fd380b8aba51b3ee…` | Sin verificar |
 | `AEAS2016` | AEAS (Asociación Española de Abastecimientos de Agua y Saneamiento), AGA (Asociación Española de Empresas Gestoras de Servicios de Agua Urbana) y ECODES. *Social sustainability in the urban water sector: current situation and recommendations*. 2016. (Es un informe de asociaciones de operadores del sector.) | `aeas-2016-social-sustainability-urban-water-sector.pdf` | `b6915c5f9e436473…` | Sin verificar |
+| `SCA2009` | Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. | `sca-sudafrica-2009-city-of-johannesburg-v-mazibuko-zasca20.pdf` | `38cc7e90b3b28b1a…` | Sin verificar (sentencia publicada por el propio tribunal) |
 
 ## Citas
 
@@ -683,4 +684,182 @@
 > cuentan con mecanismos de acción social que consisten, actualmente, en bonificaciones contempladas en la tarifa de agua y/o en Fondos de Solidaridad, correspondiendo a los poderes y administraciones públicas la determinación de los beneficiarios.
 
 — Asociación Española del Agua Urbana (DAQUAS). *Datos sobre los servicios del agua urbana en España. Resultados del XVIII Estudio Nacional de Suministro de Agua Potable y Saneamiento en España 2025*. Informe de prensa. Madrid, 3 de diciembre de 2025. **p. PDF 10.** Fuente: `DAQUAS2025`.
+
+### C69
+
+**Afirmación que respalda:** La ley sudafricana de servicios de agua y sus reglamentos fijan un suministro básico mínimo de 6 kl por hogar y mes o 25 L por persona y día.
+
+> prescribes a basic minimum supply of water of 6kl per household per month or 25 litres per person per day.
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 12 (impresa 12).** Fuente: `SCA2009`.
+
+### C70
+
+**Afirmación que respalda:** El Libro Blanco de 1994 del Departamento de Agua define el suministro básico en 25 L por persona y día y dice que no se considera adecuado para una vida plena, sana y productiva.
+
+> Basic water supply is defined as 25 litres per person per day. This is considered to be the minimum required for direct consumption, for the preparation of food and for personal hygiene. It is not considered to be adequate for a full, healthy and productive life which is why it is considered as a minimum.
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 13 (impresa 13).** Fuente: `SCA2009`.
+
+*Nota:* Es el tribunal quien cita el Libro Blanco de 1994 (Department of Water Affairs and Forestry, *Water Supply and Sanitation Policy*); no se ha leído el original.
+
+### C71
+
+**Afirmación que respalda:** En 2003 el Departamento planteaba considerar subir el nivel básico de 25 a 50 L por persona.
+
+> reviewed in future to consider increasing the basic level from 25 to 50 litres per person
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 13 (impresa 13).** Fuente: `SCA2009`.
+
+*Nota:* Cita del marco estratégico de 2003 (*Water is Life, Sanitation is Dignity*) reproducida por el tribunal.
+
+### C72
+
+**Afirmación que respalda:** El tribunal analiza el artículo de Gleick (1996), que usaron los demandantes, y concluye que, en el mejor de los casos para ellos, un residente de Phiri necesita un mínimo de 48 L al día.
+
+> Gleick's evidence, at best for the respondents, is to the effect that a Phiri resident, who is not living in tropical or subtropical conditions, requires a minimum of 48 litres per day.
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 14 (impresa 14).** Fuente: `SCA2009`.
+
+### C73
+
+**Afirmación que respalda:** Documento base de la ciudad: los 6 kl por hogar se basan en el estándar de 25 L por día y un hogar de 8 personas.
+
+> The amount of 6kl is based on the RDP standard of 25l per day, and a household size of 8 people.
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 20 (impresa 20).** Fuente: `SCA2009`.
+
+*Nota:* Cita del documento base de la ciudad de Johannesburgo reproducida por el tribunal.
+
+### C74
+
+**Afirmación que respalda:** Documento base de la ciudad: el tamaño medio de la unidad de consumo en las zonas más pobres de Johannesburgo es de 7 a 8 personas.
+
+> Evidence suggests that the average consumer unit size in the poorer areas of Johannesburg is 7 to 8 people
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 20 (impresa 20).** Fuente: `SCA2009`.
+
+*Nota:* Cita del documento base de la ciudad reproducida por el tribunal.
+
+### C75
+
+**Afirmación que respalda:** Medida interina de la ciudad: subir de 6 a 10 kl el agua gratuita para hogares pobres identificados («targeted poor households»), usando el Registro de Indigentes como base.
+
+> That the free basic water allocation to targeted poor households be increased from 6kl to 10kl so as to ensure that up to 13 people on a stand would receive at least 25 litres of water per day.
+>
+> That the City's existing Register of Indigents be used as a basis for targeting poor households ie that 10kl of free water be provided to accountholders on the Register of Indigents.
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 20 (impresa 20).** Fuente: `SCA2009`.
+
+*Cita compuesta: los fragmentos están en la misma página del original, en ese orden o separados por otro texto de la tabla o del párrafo.*
+
+### C76
+
+**Afirmación que respalda:** En enero de 2007 había 118.549 titulares de cuenta inscritos en el Registro de Indigentes.
+
+> January 2007 there were 118 549 accountholders registered on the register.
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 21 (impresa 21).** Fuente: `SCA2009`.
+
+### C77
+
+**Afirmación que respalda:** La ciudad admite que el método para focalizar no es perfecto, pero sostiene que es práctico y que una solución más focalizada costaría una cantidad prohibitiva.
+
+> The City concedes that the method adopted to target those that cannot afford to pay for water is not perfect but contends that it is a practical approach and that the cost of a more targeted solution would be prohibitive.
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 21 (impresa 21).** Fuente: `SCA2009`.
+
+### C78
+
+**Afirmación que respalda:** La ciudad alegó que no tenía recursos para dar agua gratuita suficiente a quienes no pueden pagarla.
+
+> It submitted that it did not have the resources to provide sufficient free water to those who cannot afford to pay for water.
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 22 (impresa 22).** Fuente: `SCA2009`.
+
+### C79
+
+**Afirmación que respalda:** Resumen de la sentencia: la autoridad local está obligada a suministrar agua gratuita a los residentes que no pueden pagarla si es razonable esperarlo.
+
+> local authority obliged to supply free water to residents who cannot afford to pay for the water if reasonable to expect it to do so
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 1 (impresa 1).** Fuente: `SCA2009`.
+
+*Nota:* Es el resumen de la sentencia de apelación; el Tribunal Constitucional contradijo después sus conclusiones (ver la cita sobre el fallo del Constitucional en la Ficha 35).
+
+### C80
+
+**Afirmación que respalda:** El tribunal de apelación dice que no hay razón para dar agua gratuita a quienes pueden pagarla.
+
+> There is however no reason why, in the interim, free water should be provided to inhabitants of Phiri who can afford to pay for the water.
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 26 (impresa 26).** Fuente: `SCA2009`.
+
+### C81
+
+**Afirmación que respalda:** Los hogares inscritos en el registro de indigentes con 8 personas o menos recibían, con la medida interina de 10 kl, 42 L gratuitos por persona y día.
+
+> households registered on the register of indigents and consisting of 8 or less people are being provided with 42 litres free water per person per day.
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 27 (impresa 27).** Fuente: `SCA2009`.
+
+### C82
+
+**Afirmación que respalda:** El tribunal considera que le correspondería a la ciudad, no a un tribunal, rehacer la política de agua gratuita.
+
+> it would be irresponsible of a court to usurp the function of the City and to itself revise the City's free water policy
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 24 (impresa 24).** Fuente: `SCA2009`.
+
+### C83
+
+**Afirmación que respalda:** Contexto: en Soweto el pago de las facturas municipales era inferior al 10 %.
+
+> The payment rate of municipal bills was less than 10%.
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 27 (impresa 27).** Fuente: `SCA2009`.
+
+### C84
+
+**Afirmación que respalda:** Contexto: con el sistema de consumo presunto y la red deteriorada, el consumo real en Soweto, incluidas fugas y desperdicio, era del orden de 67 kl por hogar y mes.
+
+> including wastage and leaks of water in Soweto, was in the order of 67kl per household per month.
+
+— Tribunal Supremo de Apelación de Sudáfrica. *City of Johannesburg v L Mazibuko* (489/08) [2009] ZASCA 20 (25 de marzo de 2009). Sentencia. **p. PDF 27 (impresa 27).** Fuente: `SCA2009`.
+
+### C85
+
+**Afirmación que respalda:** En Phiri, la asignación anterior era de 200 L por día para cada hogar, que tenía una media de 16 personas.
+
+> This was an increase from the previous allocation whereby each household (on average containing 16 persons) was provided with 200 litres per day.
+
+— Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, ONU-Hábitat y OMS. *The Right to Water*. Fact Sheet No. 35. Naciones Unidas; 2010. **p. PDF 46 (impresa 41).** Fuente: `OHCHR2010`.
+
+### C86
+
+**Afirmación que respalda:** Con los contadores de prepago, al agotar la asignación gratuita el suministro se cortaba automáticamente y los demandantes se quedaban sin agua los últimos 15 días de cada mes.
+
+> Once this allocation was reached, the meters automatically shut off the supply. For the applicants, this meant that they went without water for the last 15 days of each month.
+
+— Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, ONU-Hábitat y OMS. *The Right to Water*. Fact Sheet No. 35. Naciones Unidas; 2010. **p. PDF 45 (impresa 40).** Fuente: `OHCHR2010`.
+
+### C87
+
+**Afirmación que respalda:** El Tribunal Superior declaró ilegal, irrazonable e inconstitucional el sistema de contadores de prepago con corte automático.
+
+> the High Court ruled that the City of Johannesburg's forced prepayment water meters scheme in Phiri with automatic shut-off mechanisms was unlawful, unreasonable and unconstitutional
+
+— Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, ONU-Hábitat y OMS. *The Right to Water*. Fact Sheet No. 35. Naciones Unidas; 2010. **p. PDF 45 (impresa 40).** Fuente: `OHCHR2010`.
+
+### C88
+
+**Afirmación que respalda:** El Tribunal Superior consideró insuficientes 25 L por persona y señaló que la ciudad tenía agua y recursos para dar 50 L, incluidos fondos del Gobierno nacional para el agua que no había usado en beneficio de los pobres.
+
+> The Court noted that 25 litres per person was insufficient, especially for people living with HIV/AIDS.
+>
+> The Court noted that the City had the water and the financial resources to provide 50 litres per person per day, including through funds provided by the national Government for water provision that the City had chosen thus far not to use for the benefit of the poor.
+
+— Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, ONU-Hábitat y OMS. *The Right to Water*. Fact Sheet No. 35. Naciones Unidas; 2010. **p. PDF 46 (impresa 41).** Fuente: `OHCHR2010`.
+
+*Cita compuesta: los fragmentos están en la misma página del original, en ese orden o separados por otro texto de la tabla o del párrafo.*
 
