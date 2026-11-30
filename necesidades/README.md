@@ -143,7 +143,7 @@ Cada necesidad se trabaja de forma independiente en su carpeta y en su rama. Ver
 
 | Necesidad | Rama | Estado |
 |---|---|---|
-| [Agua y saneamiento](agua/README.md) | `necesidades-basicas/agua` | Sin empezar |
+| [Agua y saneamiento](agua/README.md) | `necesidades-basicas/agua` | En análisis |
 | [Alimentación básica](alimentacion/README.md) | `necesidades-basicas/alimentacion` | Sin empezar |
 | [Vivienda y alojamiento](vivienda/README.md) | `necesidades-basicas/vivienda` | Sin empezar |
 | [Energía](energia/README.md) | `necesidades-basicas/energia` | Sin empezar |
