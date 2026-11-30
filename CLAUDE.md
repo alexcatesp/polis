@@ -14,3 +14,4 @@ Decisiones (30/11/2026): nivel A (supervivencia) primero; provisión en especie.
 - Tras cada cambio importante: actualizar `README.md` y este archivo, y hacer commit y push.
 - Si cambia el estado del proyecto, actualizar también la entrada en la web personal (`data/projectDetails.ts` y `data/translations.ts`).
 - Pendiente: imagen del proyecto (`public/images/projects/polis.webp` en la web personal).
+- Licencia CC0 1.0 (`LICENSE`). `main` protegida en GitHub: solo cambios por pull request (también para el propietario).

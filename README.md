@@ -30,3 +30,7 @@ Borrador v0 del catálogo de necesidades: agua y saneamiento y alimentación bá
 ## Enlaces
 
 - Página del proyecto en la web personal: `/proyectos/polis/`.
+
+## Licencia
+
+[CC0 1.0](LICENSE): dominio público. Cualquiera puede usar, copiar y modificar el contenido sin condiciones.
