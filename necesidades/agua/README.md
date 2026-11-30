@@ -45,7 +45,7 @@ Conclusiones provisionales:
 - Propuesta: opción D (híbrida), con control por consumo proporcionado y vía de ampliación.
 
 ## 7. Coste (orden de magnitud)
-_Solo cuando las fases anteriores estén cerradas._
+Análisis en [`justificacion-economica.md`](justificacion-economica.md). Resumen provisional: coste fiscal máximo de ~708 / ~1.770 / ~3.539 M€ al año para 20 / 50 / 100 L/día y 48 M de personas, que equivale a trasladar al sector público una parte de lo que los hogares ya pagan (~39 % con 50 L/día). La justificación sanitaria está **por comprobar**.
 
 ## 8. Riesgos y objeciones
 
@@ -58,3 +58,4 @@ _Solo cuando las fases anteriores estén cerradas._
 2. ¿Se incluye el saneamiento en la gratuidad, o solo el suministro?
 3. ¿Qué hacemos con las personas sin conexión formal a la red?
 4. ¿Es aceptable usar el consumo como señal de control, con las garantías de protección de datos?
+5. ¿Se justifica el coste por los costes sanitarios evitados, por derechos y equidad, o conviene focalizar o financiar con subsidio cruzado?
