@@ -18,7 +18,7 @@ Un empadronado fantasma **no recibe nada por sí mismo**: el agua gratuita es un
 
 ### Orden de magnitud de lo que está en juego
 
-Las categorías de acceso de la OMS (2.ª ed., 2020; ver [`fuentes.md`](fuentes.md) F4) dan estos volúmenes. El coste usa el coste unitario medio del INE de 2024, **2,02 €/m³** (suministro y saneamiento, ya verificado en F3), que probablemente **sobrestima** el coste marginal real porque incluye cánones, depuración y otros costes.
+Los niveles de acceso de la OMS (2.ª ed., 2020; ver [`fuentes.md`](fuentes.md) §1.2) describen estos volúmenes **típicos** (no recomendados). El coste usa el coste unitario medio del INE de 2024, **2,02 €/m³** (suministro y saneamiento, ya verificado en F3), que probablemente **sobrestima** el coste marginal real porque incluye cánones, depuración y otros costes.
 
 | Techo gratuito por persona | m³ por persona y año | Coste máximo por persona y año |
 |---|---|---|

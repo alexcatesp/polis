@@ -11,19 +11,20 @@
 ## 2. Cantidad por persona
 Punto de partida (de la [visión general](../README.md), a verificar): 15–20 L/día por persona para beber, cocinar e higiene básica (Sphere 15 L; OMS 20 L), más saneamiento (alcantarillado y depuración).
 
-Registro completo y estado de verificación en [`fuentes.md`](fuentes.md).
+Registro completo y estado de verificación en [`fuentes.md`](fuentes.md). Las cifras siguientes están leídas en la fuente primaria.
 
-| Dato | Valor | Fuente | Verificada |
-|---|---|---|---|
-| Mínimo de supervivencia, según Gleick (1996) | 50 L/día = 5 beber + 20 saneamiento + 15 baño + 10 cocina | F1 Gleick 1996 | Sí |
-| Beber (supervivencia, clima moderado) | 2–5 L/día | F1 Gleick 1996 | Sí |
-| Acceso inadecuado / básico / intermedio / óptimo | 5 / 20 / 50 / 100+ L/día | F4 OMS (infografía, 2.ª ed.) | Sí (infografía) |
-| Consumo humanitario habitual | 15–20 L/día, con evidencia de baja calidad | F2 UKHSA | Sí |
-| Consumo medio de los hogares en España | 128 L/día por habitante (2024) | F3 INE | Sí |
-| Coste unitario del agua en España | 2,02 €/m³ (suministro 1,09 + saneamiento 0,93; 2024) | F3 INE | Sí |
-| Sphere 15 L/día; EFSA 2,0/2,5 L de agua total; ONU 50–100 L/día | — | S1, S2, S3 | No (secundarias) |
+| L/persona/día | Qué es | Fuente |
+|---|---|---|
+| 2,7–5,3 | Mínimo para **beber** (según sexo, clima y actividad) | OMS 2020, Tabla 7 |
+| 7,5 | Mínimo absoluto de corta duración | OMS 2003; Sphere 2018 |
+| 15 | Mínimo humanitario (beber, cocinar, higiene básica) | Sphere 2018, estándar 2.1 |
+| 20 | «A menudo suficiente» para beber, cocinar, manos y cara, pero **no** ducha ni lavadora | OMS 2020 |
+| **50** | «Mínimo aceptable para mantener salud y dignidad» en contexto **urbano de renta media** | Sphere 2018; Gleick 1996 |
+| 100 o más | Volumen típico del acceso óptimo (ducha y lavadora en casa) | OMS 2020, Tabla 11 |
+| 128 | Consumo medio real de los hogares en España | INE 2024 |
+| 2,02 €/m³ | Coste unitario del agua en España (suministro 1,09 + saneamiento 0,93) | INE 2024 |
 
-**Hallazgo:** no existe una cifra científica cerrada del mínimo. El propio resumen de UKHSA concluye que 15–20 L/día «no está basado en evidencia de buena calidad». El techo gratuito es, por tanto, una **decisión normativa** que hay que justificar, no un dato.
+**Hallazgo:** no existe una cifra científica cerrada del mínimo. La OMS 2020 admite que no hay evidencia empírica suficiente para definir un mínimo para cocinar e higiene, y la revisión sistemática de De Buck (2015) la califica de «very low». El techo gratuito es, por tanto, una **decisión normativa** que hay que justificar, no un dato. Los 20 L/día no cubren ducha ni lavadora; Sphere apunta a 50 L/día para un contexto urbano de renta media.
 
 **Decisión pendiente:** qué techo gratuito se adopta (20, 50 o 100 L/día). Con el coste unitario del INE (2,02 €/m³), el coste máximo es de ~15, ~37 o ~74 € por persona y año.
 
