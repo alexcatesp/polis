@@ -12,6 +12,11 @@ Es un sistema **escalable**: se empezaría por una ciudad y luego se extendería
 4. Financiación y viabilidad económica.
 5. Escalado al conjunto del Estado.
 
+## Decisiones
+
+- Empezar por el **nivel de supervivencia** y ver qué margen económico deja para ir añadiendo más necesidades.
+- Provisión **en especie** (el Estado entrega o garantiza los bienes y servicios).
+
 ## Estado actual
 
 Borrador v0 del catálogo de necesidades: agua y saneamiento y alimentación básica (propuestas iniciales), más vivienda, energía, salud, educación, higiene y vestido, cuidados, seguridad y justicia, y varias a debatir (conectividad, movilidad, renta residual). Las cifras son órdenes de magnitud y están **pendientes de verificar**.

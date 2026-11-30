@@ -2,6 +2,25 @@
 
 > Borrador v0 (30/11/2026). Las cifras son **órdenes de magnitud** a partir de referencias conocidas (OMS, Sphere, EFSA, guías alimentarias españolas, INE). **Hay que verificarlas con la fuente primaria antes de calcular costes.** Aquí no hay costes todavía: primero, qué y cuánto.
 
+## 0. Decisiones tomadas (30/11/2026)
+
+1. **Nivel A (supervivencia) primero.** Se calcula primero el mínimo vital y se mira qué margen económico deja. Si sobra, se avanza hacia el nivel B (dignidad y prosperidad) por fases.
+2. **Provisión en especie:** el Estado entrega o garantiza directamente los bienes y servicios, no dinero ni bonos.
+
+### Cantidades de nivel A por persona (orden de magnitud, a verificar)
+
+| Necesidad | Cantidad mínima | Referencia |
+|---|---|---|
+| Agua | 15–20 L/día (beber, cocinar, higiene básica) | Sphere (15 L), OMS (20 L, acceso básico) |
+| Saneamiento | 1 inodoro por ≤ 20 personas, o conexión a alcantarillado | Sphere |
+| Alimentación | ~2.100 kcal/día, con alimentos básicos de §2.2 en sus cantidades menores | Sphere |
+| Higiene | ~250 g de jabón/mes, más productos menstruales | Sphere |
+| Alojamiento | Techo seguro y con intimidad; mínimo humanitario 3,5 m²/persona (en una ciudad estable se exige bastante más) | Sphere |
+| Energía | Cocinar, luz y calefacción básica; kWh por determinar según clima | — |
+| Salud | Atención primaria, urgencias, medicamentos esenciales y vacunas | OMS |
+
+Quedan fuera del nivel A, por ahora: educación más allá de la obligatoria, conectividad, movilidad, renta residual y ocio.
+
 ## 1. Criterio: ¿qué es una necesidad básica?
 
 Propuesta de trabajo: algo es básico si **su carencia causa un daño grave y objetivo** (enfermedad, exclusión, imposibilidad de participar en la sociedad) y **no se puede sustituir por otra cosa**. Se apoya en la teoría de las necesidades humanas de Doyal y Gough (salud física y autonomía), en el art. 25 de la Declaración Universal de Derechos Humanos y en los estándares humanitarios Sphere.
@@ -104,15 +123,15 @@ Cantidad: no se mide en kg, sino en **cobertura universal y tiempos de acceso** 
 
 ## 4. Preguntas abiertas
 
-1. ¿Nivel A (supervivencia) o nivel B (dignidad y prosperidad)?
-2. ¿Se provee **en especie** (el Estado entrega comida, vivienda…) o **en dinero/bonos** con los que cada persona compra? Cambia por completo el coste y la libertad individual.
+1. ~~¿Nivel A o B?~~ Resuelto: empezar por A.
+2. ~~¿En especie o en dinero?~~ Resuelto: en especie.
 3. ¿Universal (todos los habitantes) o solo para quien lo necesita?
 4. ¿Qué cuenta como «habitante» (residentes, empadronados, visitantes, migrantes)?
 5. Ciudad piloto: ¿qué ciudad? Su clima, renta y población condicionan las cantidades.
 
 ## 5. Próximos pasos
 
-- [ ] Fijar el criterio y el nivel (A/B).
+- [x] Fijar el nivel (A primero) y la forma de provisión (en especie).
 - [ ] Verificar cada cifra con su fuente primaria y anotar la fuente exacta.
 - [ ] Elegir ciudad piloto y su población por tramos de edad.
 - [ ] Multiplicar cantidades por población para obtener volúmenes (aún sin precios).

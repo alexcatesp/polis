@@ -5,6 +5,8 @@ Polis: proyecto de reflexión y cálculo para estudiar si el Estado puede provee
 ## Estado
 Fase 1: identificar necesidades básicas y su cantidad por persona (sin costes todavía). Ver `docs/necesidades-basicas.md`.
 
+Decisiones (30/11/2026): nivel A (supervivencia) primero; provisión en especie.
+
 ## Convenciones
 - Idioma: español.
 - Las cifras llevan su fuente y se marcan «a verificar» hasta contrastarlas con la fuente primaria.
