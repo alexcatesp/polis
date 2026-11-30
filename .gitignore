@@ -1,0 +1,6 @@
+# Documentos de fuentes: no se versionan (licencias no compatibles con CC0, y peso)
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
